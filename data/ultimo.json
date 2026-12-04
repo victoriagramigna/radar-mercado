@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-04T08:45:59.465535+00:00",
+  "generado_utc": "2026-12-04T10:38:25.547161+00:00",
   "proxima_corrida_estimada_utc": "2026-12-04T14:00:00+00:00",
   "tickers_ok": 265,
   "tickers_fallidos": [
@@ -5080,7 +5080,7 @@
   "regimen_mercado": {
     "sano": true,
     "sin_datos": false,
-    "vix": 21.37,
+    "vix": 20.61,
     "motivo": null
   },
   "alertas": [
