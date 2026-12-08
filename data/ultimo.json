@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-08T02:43:31.123295+00:00",
+  "generado_utc": "2026-12-08T07:05:16.298073+00:00",
   "proxima_corrida_estimada_utc": "2026-12-08T14:00:00+00:00",
   "tickers_ok": 265,
   "tickers_fallidos": [
@@ -5622,7 +5622,7 @@
       "Ticker": "ETSY",
       "Sector": "Consumo",
       "Tipo": "tecnico",
-      "Estado": "🔨 Recién cruzó, sin confirmar",
+      "Estado": "✅ Confirmado",
       "Score": "2/7",
       "Score_num": 2.0,
       "Señales": [
@@ -5633,7 +5633,7 @@
       "RSI": 45.1,
       "Vol_rel": 1.16,
       "Precio": 82.45,
-      "fecha_evento": "2026-12-08T02:43:31.123295+00:00",
+      "fecha_evento": "2026-12-08T07:05:16.298073+00:00",
       "VCP": {
         "valido": false,
         "contracciones_detectadas": 1,
@@ -5729,7 +5729,7 @@
       "Ticker": "TTE",
       "Sector": "Energía",
       "Tipo": "tecnico",
-      "Estado": "🔨 Recién cruzó, sin confirmar",
+      "Estado": "✅ Confirmado",
       "Score": "2/7",
       "Score_num": 2.0,
       "Señales": [
@@ -5740,7 +5740,7 @@
       "RSI": 44.3,
       "Vol_rel": 0.91,
       "Precio": 88.32,
-      "fecha_evento": "2026-12-08T02:43:31.123295+00:00",
+      "fecha_evento": "2026-12-08T07:05:16.298073+00:00",
       "VCP": {
         "valido": true,
         "contracciones_detectadas": 2,
@@ -5867,7 +5867,7 @@
       "Ticker": "AEM",
       "Sector": "Materiales",
       "Tipo": "tecnico",
-      "Estado": "🛑 Perdió EMA200 tras rebote — stop sugerido",
+      "Estado": "🔻 Rompió piso (SMA200)",
       "Score": "1/7",
       "Score_num": 1.0,
       "Señales": [
@@ -5877,7 +5877,7 @@
       "RSI": 56.5,
       "Vol_rel": 0.57,
       "Precio": 179.67,
-      "fecha_evento": "2026-12-08T02:43:31.123295+00:00",
+      "fecha_evento": "2026-12-08T07:05:16.298073+00:00",
       "VCP": {
         "valido": false,
         "contracciones_detectadas": 0,
@@ -5907,8 +5907,8 @@
       },
       "SMA21": 173.3,
       "Var_dia_%": null,
-      "Señal técnica": "MANTENER",
-      "Recomendación final": "MANTENER",
+      "Señal técnica": "VENTA",
+      "Recomendación final": "VENTA",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 25.9,
@@ -5920,7 +5920,7 @@
       "Ticker": "CAR",
       "Sector": "Consumo",
       "Tipo": "tecnico",
-      "Estado": "🛑 Perdió EMA200 tras rebote — stop sugerido",
+      "Estado": "🔻 Rompió piso (SMA200)",
       "Score": "1/7",
       "Score_num": 1.0,
       "Señales": [
@@ -5930,7 +5930,7 @@
       "RSI": 68.5,
       "Vol_rel": 0.72,
       "Precio": 138.32,
-      "fecha_evento": "2026-12-08T02:43:31.123295+00:00",
+      "fecha_evento": "2026-12-08T07:05:16.298073+00:00",
       "VCP": {
         "valido": false,
         "contracciones_detectadas": 1,
@@ -5960,8 +5960,8 @@
       },
       "SMA21": 131.53,
       "Var_dia_%": null,
-      "Señal técnica": "MANTENER",
-      "Recomendación final": "MANTENER",
+      "Señal técnica": "VENTA",
+      "Recomendación final": "VENTA",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 32.6,
@@ -6026,7 +6026,7 @@
       "Ticker": "JD",
       "Sector": "Consumo",
       "Tipo": "tecnico",
-      "Estado": "🔨 Recién cruzó, sin confirmar",
+      "Estado": "✅ Confirmado",
       "Score": "2/7",
       "Score_num": 2.0,
       "Señales": [
@@ -6037,7 +6037,7 @@
       "RSI": 41.4,
       "Vol_rel": 0.98,
       "Precio": 25.91,
-      "fecha_evento": "2026-12-08T02:43:31.123295+00:00",
+      "fecha_evento": "2026-12-08T07:05:16.298073+00:00",
       "VCP": {
         "valido": false,
         "contracciones_detectadas": 1,
@@ -6186,7 +6186,7 @@
       "Ticker": "RGTI",
       "Sector": "Tecnología",
       "Tipo": "tecnico",
-      "Estado": "🔨 Recién cruzó, sin confirmar",
+      "Estado": "✅ Confirmado",
       "Score": "1/7",
       "Score_num": 1.0,
       "Señales": [
@@ -6196,7 +6196,7 @@
       "RSI": 59.7,
       "Vol_rel": 1.11,
       "Precio": 10.88,
-      "fecha_evento": "2026-12-08T02:43:31.123295+00:00",
+      "fecha_evento": "2026-12-08T07:05:16.298073+00:00",
       "VCP": {
         "valido": false,
         "contracciones_detectadas": 0,
