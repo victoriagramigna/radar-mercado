@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-10T03:51:42.272771+00:00",
+  "generado_utc": "2026-12-10T09:30:39.443135+00:00",
   "proxima_corrida_estimada_utc": "2026-12-10T14:00:00+00:00",
   "tickers_ok": 265,
   "tickers_fallidos": [
@@ -5080,7 +5080,7 @@
   "regimen_mercado": {
     "sano": true,
     "sin_datos": false,
-    "vix": 20.73,
+    "vix": 21.59,
     "motivo": null
   },
   "alertas": [
@@ -5428,7 +5428,7 @@
       "Ticker": "TX",
       "Sector": "Materiales",
       "Tipo": "tecnico",
-      "Estado": "🔨 Recién cruzó, sin confirmar",
+      "Estado": "✅ Confirmado",
       "Score": "1/7",
       "Score_num": 1.0,
       "Señales": [
@@ -5465,7 +5465,7 @@
       "Vol_rel": 0.96,
       "SMA21": 50.01,
       "Precio": 53.15,
-      "fecha_evento": "2026-12-10T03:51:42.272771+00:00",
+      "fecha_evento": "2026-12-10T09:30:39.443135+00:00",
       "Stop_sugerido": null,
       "Señal técnica": "MANTENER",
       "Recomendación final": "MANTENER",
@@ -5789,59 +5789,6 @@
       "Var_SPY_dia_%": 0.05
     },
     {
-      "Ticker": "ETSY",
-      "Sector": "Consumo",
-      "Tipo": "tecnico",
-      "Estado": "✅ Confirmado",
-      "Score": "2/7",
-      "Score_num": 2.0,
-      "Señales": [
-        "RSI diario sano",
-        "RSI semanal cruzó alcista"
-      ],
-      "VCP": {
-        "valido": false,
-        "contracciones_detectadas": 1,
-        "olas": [
-          {
-            "ola": 1,
-            "rango_%": 9.51,
-            "vol_prom": 3440370.0
-          },
-          {
-            "ola": 2,
-            "rango_%": 11.26,
-            "vol_prom": 4190320.0
-          },
-          {
-            "ola": 3,
-            "rango_%": 16.31,
-            "vol_prom": 2888870.0
-          },
-          {
-            "ola": 4,
-            "rango_%": 4.84,
-            "vol_prom": 2619740.0
-          }
-        ],
-        "motivo": "solo 1 contracción(es), se necesitan 2"
-      },
-      "RSI": 40.8,
-      "Vol_rel": 0.74,
-      "SMA21": 82.17,
-      "Precio": 80.76,
-      "fecha_evento": "2026-12-08T07:05:16.298073+00:00",
-      "Stop_sugerido": null,
-      "Señal técnica": "MANTENER",
-      "Recomendación final": "MANTENER",
-      "Ajustado por": "sin ajustes",
-      "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 42.2,
-      "Dist_Max52w_%": -16.1,
-      "RS_sector": 59.5,
-      "Var_SPY_dia_%": 0.05
-    },
-    {
       "Ticker": "META",
       "Sector": "Tecnología",
       "Tipo": "tecnico",
@@ -5950,7 +5897,7 @@
       "Ticker": "TJX",
       "Sector": "Consumo",
       "Tipo": "tecnico",
-      "Estado": "🔨 Recién cruzó, sin confirmar",
+      "Estado": "✅ Confirmado",
       "Score": "1/7",
       "Score_num": 1.0,
       "Señales": [
@@ -5987,7 +5934,7 @@
       "Vol_rel": 0.73,
       "SMA21": 137.9,
       "Precio": 137.61,
-      "fecha_evento": "2026-12-10T03:51:42.272771+00:00",
+      "fecha_evento": "2026-12-10T09:30:39.443135+00:00",
       "Stop_sugerido": null,
       "Señal técnica": "MANTENER",
       "Recomendación final": "MANTENER",
@@ -5999,62 +5946,10 @@
       "Var_SPY_dia_%": 0.05
     },
     {
-      "Ticker": "TTE",
-      "Sector": "Energía",
-      "Tipo": "tecnico",
-      "Estado": "✅ Confirmado",
-      "Score": "1/7",
-      "Score_num": 1.0,
-      "Señales": [
-        "RSI diario sano"
-      ],
-      "VCP": {
-        "valido": false,
-        "contracciones_detectadas": 1,
-        "olas": [
-          {
-            "ola": 1,
-            "rango_%": 5.96,
-            "vol_prom": 2337370.0
-          },
-          {
-            "ola": 2,
-            "rango_%": 8.55,
-            "vol_prom": 1438580.0
-          },
-          {
-            "ola": 3,
-            "rango_%": 7.73,
-            "vol_prom": 1000930.0
-          },
-          {
-            "ola": 4,
-            "rango_%": 4.18,
-            "vol_prom": 1065030.0
-          }
-        ],
-        "motivo": "solo 1 contracción(es), se necesitan 2"
-      },
-      "RSI": 51.5,
-      "Vol_rel": 1.43,
-      "SMA21": 87.51,
-      "Precio": 87.48,
-      "fecha_evento": "2026-12-08T07:05:16.298073+00:00",
-      "Stop_sugerido": null,
-      "Señal técnica": "MANTENER",
-      "Recomendación final": "MANTENER",
-      "Ajustado por": "sin ajustes",
-      "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 42.1,
-      "Dist_Max52w_%": -8.2,
-      "RS_sector": 44.7,
-      "Var_SPY_dia_%": 0.05
-    },
-    {
       "Ticker": "UAL",
       "Sector": "Transporte",
       "Tipo": "tecnico",
-      "Estado": "🔨 Recién cruzó, sin confirmar",
+      "Estado": "✅ Confirmado",
       "Score": "1/7",
       "Score_num": 1.0,
       "Señales": [
@@ -6091,7 +5986,7 @@
       "Vol_rel": 1.25,
       "SMA21": 107.91,
       "Precio": 106.32,
-      "fecha_evento": "2026-12-10T03:51:42.272771+00:00",
+      "fecha_evento": "2026-12-10T09:30:39.443135+00:00",
       "Stop_sugerido": null,
       "Señal técnica": "MANTENER",
       "Recomendación final": "MANTENER",
@@ -6213,7 +6108,7 @@
       "Ticker": "DECK",
       "Sector": "Consumo",
       "Tipo": "tecnico",
-      "Estado": "🔨 Recién cruzó, sin confirmar",
+      "Estado": "✅ Confirmado",
       "Score": "1/7",
       "Score_num": 1.0,
       "Señales": [
@@ -6250,7 +6145,7 @@
       "Vol_rel": 1.0,
       "SMA21": 82.44,
       "Precio": 78.42,
-      "fecha_evento": "2026-12-10T03:51:42.272771+00:00",
+      "fecha_evento": "2026-12-10T09:30:39.443135+00:00",
       "Stop_sugerido": null,
       "Señal técnica": "MANTENER",
       "Recomendación final": "MANTENER",
@@ -6419,56 +6314,6 @@
       "Radar_Score": 39.4,
       "Dist_Max52w_%": -14.8,
       "RS_sector": 45.8,
-      "Var_SPY_dia_%": 0.05
-    },
-    {
-      "Ticker": "RGTI",
-      "Sector": "Tecnología",
-      "Tipo": "tecnico",
-      "Estado": "✅ Confirmado",
-      "Score": "0/7",
-      "Score_num": 0.0,
-      "Señales": [],
-      "VCP": {
-        "valido": false,
-        "contracciones_detectadas": 0,
-        "olas": [
-          {
-            "ola": 1,
-            "rango_%": 10.4,
-            "vol_prom": 14930660.0
-          },
-          {
-            "ola": 2,
-            "rango_%": 31.78,
-            "vol_prom": 16822150.0
-          },
-          {
-            "ola": 3,
-            "rango_%": 55.17,
-            "vol_prom": 19757250.0
-          },
-          {
-            "ola": 4,
-            "rango_%": 53.25,
-            "vol_prom": 27636870.0
-          }
-        ],
-        "motivo": "solo 0 contracción(es), se necesitan 2"
-      },
-      "RSI": 66.4,
-      "Vol_rel": 1.2,
-      "SMA21": 9.59,
-      "Precio": 11.3,
-      "fecha_evento": "2026-12-08T07:05:16.298073+00:00",
-      "Stop_sugerido": null,
-      "Señal técnica": "MANTENER",
-      "Recomendación final": "MANTENER",
-      "Ajustado por": "sin ajustes",
-      "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 16.1,
-      "Dist_Max52w_%": -58.2,
-      "RS_sector": 47.0,
       "Var_SPY_dia_%": 0.05
     },
     {
