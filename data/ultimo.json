@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-11T06:19:11.611730+00:00",
+  "generado_utc": "2026-12-11T10:53:19.549518+00:00",
   "proxima_corrida_estimada_utc": "2026-12-11T14:00:00+00:00",
   "tickers_ok": 265,
   "tickers_fallidos": [
@@ -5080,8 +5080,8 @@
   "regimen_mercado": {
     "sano": false,
     "sin_datos": false,
-    "vix": 26.23,
-    "motivo": "VIX en 26.2 (umbral: 25) -- mercado nervioso"
+    "vix": 26.05,
+    "motivo": "VIX en 26.0 (umbral: 25) -- mercado nervioso"
   },
   "alertas": [
     {
@@ -5105,7 +5105,7 @@
       "SMA21": null,
       "Señal técnica": "COMPRA",
       "Recomendación final": "MANTENER",
-      "Ajustado por": "sin ajustes; régimen de mercado volátil (VIX en 26.2 (umbral: 25) -- mercado nervioso)",
+      "Ajustado por": "sin ajustes; régimen de mercado volátil (VIX en 26.0 (umbral: 25) -- mercado nervioso)",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 38.0,
       "Dist_Max52w_%": -3.8,
@@ -5116,7 +5116,7 @@
       "Ticker": "GLOB",
       "Sector": "Tecnología",
       "Tipo": "tecnico",
-      "Estado": "🛑 Perdió EMA200 tras rebote — stop sugerido",
+      "Estado": "🔻 Rompió piso (SMA200)",
       "Score": "1/7",
       "Score_num": 1.0,
       "Señales": [
@@ -5126,7 +5126,7 @@
       "RSI": 56.2,
       "Vol_rel": 0.64,
       "Precio": 43.04,
-      "fecha_evento": "2026-12-11T06:19:11.611730+00:00",
+      "fecha_evento": "2026-12-11T10:53:19.549518+00:00",
       "VCP": {
         "valido": false,
         "contracciones_detectadas": 1,
@@ -5155,8 +5155,8 @@
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "SMA21": 46.02,
-      "Señal técnica": "MANTENER",
-      "Recomendación final": "MANTENER",
+      "Señal técnica": "VENTA",
+      "Recomendación final": "VENTA",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 22.8,
@@ -5273,7 +5273,7 @@
       "Ticker": "XYZ",
       "Sector": "Fintech",
       "Tipo": "tecnico",
-      "Estado": "🛑 Perdió EMA200 tras rebote — stop sugerido",
+      "Estado": "🔻 Rompió piso (SMA200)",
       "Score": "1/7",
       "Score_num": 1.0,
       "Señales": [
@@ -5283,7 +5283,7 @@
       "RSI": 48.9,
       "Vol_rel": 0.78,
       "Precio": 73.7,
-      "fecha_evento": "2026-12-11T06:19:11.611730+00:00",
+      "fecha_evento": "2026-12-11T10:53:19.549518+00:00",
       "VCP": {
         "valido": false,
         "contracciones_detectadas": 1,
@@ -5312,8 +5312,8 @@
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "SMA21": 77.96,
-      "Señal técnica": "MANTENER",
-      "Recomendación final": "MANTENER",
+      "Señal técnica": "VENTA",
+      "Recomendación final": "VENTA",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 22.3,
@@ -5447,7 +5447,7 @@
       "SMA21": null,
       "Señal técnica": "COMPRA",
       "Recomendación final": "MANTENER",
-      "Ajustado por": "sin ajustes; régimen de mercado volátil (VIX en 26.2 (umbral: 25) -- mercado nervioso)",
+      "Ajustado por": "sin ajustes; régimen de mercado volátil (VIX en 26.0 (umbral: 25) -- mercado nervioso)",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 59.4,
       "Dist_Max52w_%": -5.0,
@@ -5527,7 +5527,7 @@
       "SMA21": null,
       "Señal técnica": "COMPRA",
       "Recomendación final": "MANTENER",
-      "Ajustado por": "sin ajustes; régimen de mercado volátil (VIX en 26.2 (umbral: 25) -- mercado nervioso)",
+      "Ajustado por": "sin ajustes; régimen de mercado volátil (VIX en 26.0 (umbral: 25) -- mercado nervioso)",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 52.6,
       "Dist_Max52w_%": -18.3,
@@ -5642,7 +5642,7 @@
       "Ticker": "ETSY",
       "Sector": "Consumo",
       "Tipo": "tecnico",
-      "Estado": "🛑 Perdió EMA200 tras rebote — stop sugerido",
+      "Estado": "🔻 Rompió piso (SMA200)",
       "Score": "0/7",
       "Score_num": 0.0,
       "Señales": [],
@@ -5650,7 +5650,7 @@
       "RSI": 39.3,
       "Vol_rel": 1.31,
       "Precio": 73.66,
-      "fecha_evento": "2026-12-11T06:19:11.611730+00:00",
+      "fecha_evento": "2026-12-11T10:53:19.549518+00:00",
       "VCP": {
         "valido": false,
         "contracciones_detectadas": 1,
@@ -5679,8 +5679,8 @@
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "SMA21": 81.56,
-      "Señal técnica": "MANTENER",
-      "Recomendación final": "MANTENER",
+      "Señal técnica": "VENTA",
+      "Recomendación final": "VENTA",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 27.6,
@@ -5953,7 +5953,7 @@
       "Ticker": "ABT",
       "Sector": "Salud",
       "Tipo": "tecnico",
-      "Estado": "🛑 Perdió EMA200 tras rebote — stop sugerido",
+      "Estado": "🔻 Rompió piso (SMA200)",
       "Score": "1/7",
       "Score_num": 1.0,
       "Señales": [
@@ -5963,7 +5963,7 @@
       "RSI": 48.6,
       "Vol_rel": 0.74,
       "Precio": 103.18,
-      "fecha_evento": "2026-12-11T06:19:11.611730+00:00",
+      "fecha_evento": "2026-12-11T10:53:19.549518+00:00",
       "VCP": {
         "valido": false,
         "contracciones_detectadas": 1,
@@ -5992,8 +5992,8 @@
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "SMA21": 105.66,
-      "Señal técnica": "MANTENER",
-      "Recomendación final": "MANTENER",
+      "Señal técnica": "VENTA",
+      "Recomendación final": "VENTA",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 29.2,
@@ -6005,7 +6005,7 @@
       "Ticker": "AEG",
       "Sector": "Fintech",
       "Tipo": "tecnico",
-      "Estado": "🛑 Perdió EMA200 tras rebote — stop sugerido",
+      "Estado": "🔻 Rompió piso (SMA200)",
       "Score": "2/7",
       "Score_num": 2.0,
       "Señales": [
@@ -6016,7 +6016,7 @@
       "RSI": 48.8,
       "Vol_rel": 1.62,
       "Precio": 8.24,
-      "fecha_evento": "2026-12-11T06:19:11.611730+00:00",
+      "fecha_evento": "2026-12-11T10:53:19.549518+00:00",
       "VCP": {
         "valido": false,
         "contracciones_detectadas": 0,
@@ -6045,8 +6045,8 @@
         "motivo": "solo 0 contracción(es), se necesitan 2"
       },
       "SMA21": 8.49,
-      "Señal técnica": "MANTENER",
-      "Recomendación final": "MANTENER",
+      "Señal técnica": "VENTA",
+      "Recomendación final": "VENTA",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 32.4,
@@ -6110,7 +6110,7 @@
       "Ticker": "AIG",
       "Sector": "Fintech",
       "Tipo": "tecnico",
-      "Estado": "🛑 Perdió EMA200 tras rebote — stop sugerido",
+      "Estado": "🔻 Rompió piso (SMA200)",
       "Score": "0/7",
       "Score_num": 0.0,
       "Señales": [],
@@ -6118,7 +6118,7 @@
       "RSI": 35.4,
       "Vol_rel": 1.14,
       "Precio": 75.69,
-      "fecha_evento": "2026-12-11T06:19:11.611730+00:00",
+      "fecha_evento": "2026-12-11T10:53:19.549518+00:00",
       "VCP": {
         "valido": false,
         "contracciones_detectadas": 1,
@@ -6147,8 +6147,8 @@
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "SMA21": 80.74,
-      "Señal técnica": "MANTENER",
-      "Recomendación final": "MANTENER",
+      "Señal técnica": "VENTA",
+      "Recomendación final": "VENTA",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 27.8,
@@ -6283,7 +6283,7 @@
       "SMA21": null,
       "Señal técnica": "COMPRA",
       "Recomendación final": "MANTENER",
-      "Ajustado por": "sin ajustes; régimen de mercado volátil (VIX en 26.2 (umbral: 25) -- mercado nervioso)",
+      "Ajustado por": "sin ajustes; régimen de mercado volátil (VIX en 26.0 (umbral: 25) -- mercado nervioso)",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 35.0,
       "Dist_Max52w_%": -4.8,
@@ -6419,7 +6419,7 @@
       "SMA21": null,
       "Señal técnica": "COMPRA",
       "Recomendación final": "MANTENER",
-      "Ajustado por": "sin ajustes; régimen de mercado volátil (VIX en 26.2 (umbral: 25) -- mercado nervioso)",
+      "Ajustado por": "sin ajustes; régimen de mercado volátil (VIX en 26.0 (umbral: 25) -- mercado nervioso)",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 37.6,
       "Dist_Max52w_%": -11.9,
@@ -6536,7 +6536,7 @@
       "Ticker": "MDT",
       "Sector": "Salud",
       "Tipo": "tecnico",
-      "Estado": "🛑 Perdió EMA200 tras rebote — stop sugerido",
+      "Estado": "🔻 Rompió piso (SMA200)",
       "Score": "0/7",
       "Score_num": 0.0,
       "Señales": [],
@@ -6544,7 +6544,7 @@
       "RSI": 19.3,
       "Vol_rel": 1.05,
       "Precio": 89.86,
-      "fecha_evento": "2026-12-11T06:19:11.611730+00:00",
+      "fecha_evento": "2026-12-11T10:53:19.549518+00:00",
       "VCP": {
         "valido": false,
         "contracciones_detectadas": 1,
@@ -6573,8 +6573,8 @@
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "SMA21": 97.16,
-      "Señal técnica": "MANTENER",
-      "Recomendación final": "MANTENER",
+      "Señal técnica": "VENTA",
+      "Recomendación final": "VENTA",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 29.9,
@@ -6690,7 +6690,7 @@
       "Ticker": "PDD",
       "Sector": "Consumo",
       "Tipo": "tecnico",
-      "Estado": "🛑 Perdió EMA200 tras rebote — stop sugerido",
+      "Estado": "🔻 Rompió piso (SMA200)",
       "Score": "1/7",
       "Score_num": 1.0,
       "Señales": [
@@ -6700,7 +6700,7 @@
       "RSI": 53.7,
       "Vol_rel": 0.7,
       "Precio": 87.46,
-      "fecha_evento": "2026-12-11T06:19:11.611730+00:00",
+      "fecha_evento": "2026-12-11T10:53:19.549518+00:00",
       "VCP": {
         "valido": false,
         "contracciones_detectadas": 1,
@@ -6729,8 +6729,8 @@
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "SMA21": 84.47,
-      "Señal técnica": "MANTENER",
-      "Recomendación final": "MANTENER",
+      "Señal técnica": "VENTA",
+      "Recomendación final": "VENTA",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 29.3,
