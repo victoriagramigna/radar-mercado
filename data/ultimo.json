@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-16T06:14:51.317005+00:00",
+  "generado_utc": "2026-12-16T09:29:24.370044+00:00",
   "proxima_corrida_estimada_utc": "2026-12-16T14:00:00+00:00",
   "tickers_ok": 265,
   "tickers_fallidos": [
@@ -1412,25 +1412,6 @@
       "Radar_Score": 42.7
     },
     {
-      "Ticker": "SHEL",
-      "Sector": "Energía",
-      "Precio": 92.28,
-      "Ret_1m_%": -6.9,
-      "Ret_3m_%": -2.8,
-      "Ret_6m_%": 14.1,
-      "Sobre_SMA50": false,
-      "Dist_Max52w_%": -14.4,
-      "SMA50": 99.45,
-      "Dist_SMA50_%": -7.21,
-      "SMA200": 90.04,
-      "Dist_SMA200_%": 2.49,
-      "RSI": 48.1,
-      "Vol_rel": 1.06,
-      "VCP_valido": false,
-      "RS_Score": 72.5,
-      "Radar_Score": 41.3
-    },
-    {
       "Ticker": "UNP",
       "Sector": "Transporte",
       "Precio": 284.2,
@@ -1446,8 +1427,8 @@
       "RSI": 45.9,
       "Vol_rel": 0.84,
       "VCP_valido": false,
-      "RS_Score": 72.1,
-      "Radar_Score": 45.0
+      "RS_Score": 72.5,
+      "Radar_Score": 45.1
     },
     {
       "Ticker": "PINS",
@@ -1465,8 +1446,8 @@
       "RSI": 67.4,
       "Vol_rel": 0.92,
       "VCP_valido": true,
-      "RS_Score": 71.7,
-      "Radar_Score": 61.1
+      "RS_Score": 72.1,
+      "Radar_Score": 61.2
     },
     {
       "Ticker": "TJX",
@@ -1484,8 +1465,8 @@
       "RSI": 48.6,
       "Vol_rel": 1.11,
       "VCP_valido": false,
-      "RS_Score": 71.3,
-      "Radar_Score": 40.5
+      "RS_Score": 71.7,
+      "Radar_Score": 40.6
     },
     {
       "Ticker": "SNAP",
@@ -1503,8 +1484,8 @@
       "RSI": 61.1,
       "Vol_rel": 0.8,
       "VCP_valido": false,
-      "RS_Score": 70.9,
-      "Radar_Score": 33.0
+      "RS_Score": 71.3,
+      "Radar_Score": 33.1
     },
     {
       "Ticker": "NGG",
@@ -1522,8 +1503,8 @@
       "RSI": 47.0,
       "Vol_rel": 0.99,
       "VCP_valido": false,
-      "RS_Score": 70.6,
-      "Radar_Score": 37.3
+      "RS_Score": 70.9,
+      "Radar_Score": 37.4
     },
     {
       "Ticker": "HWM",
@@ -1541,8 +1522,8 @@
       "RSI": 66.1,
       "Vol_rel": 1.19,
       "VCP_valido": true,
-      "RS_Score": 70.2,
-      "Radar_Score": 70.4
+      "RS_Score": 70.6,
+      "Radar_Score": 70.6
     },
     {
       "Ticker": "HOG",
@@ -1560,8 +1541,8 @@
       "RSI": 24.2,
       "Vol_rel": 1.29,
       "VCP_valido": false,
-      "RS_Score": 69.8,
-      "Radar_Score": 44.9
+      "RS_Score": 70.2,
+      "Radar_Score": 45.1
     },
     {
       "Ticker": "LIN",
@@ -1579,8 +1560,8 @@
       "RSI": 38.8,
       "Vol_rel": 0.81,
       "VCP_valido": false,
-      "RS_Score": 69.4,
-      "Radar_Score": 40.1
+      "RS_Score": 69.8,
+      "Radar_Score": 40.2
     },
     {
       "Ticker": "AMZN",
@@ -1598,8 +1579,8 @@
       "RSI": 48.1,
       "Vol_rel": 0.87,
       "VCP_valido": true,
-      "RS_Score": 69.1,
-      "Radar_Score": 73.3
+      "RS_Score": 69.4,
+      "Radar_Score": 73.4
     },
     {
       "Ticker": "NVS",
@@ -1617,8 +1598,27 @@
       "RSI": 45.4,
       "Vol_rel": 1.04,
       "VCP_valido": true,
+      "RS_Score": 69.1,
+      "Radar_Score": 71.8
+    },
+    {
+      "Ticker": "SHEL",
+      "Sector": "Energía",
+      "Precio": 89.88,
+      "Ret_1m_%": -8.0,
+      "Ret_3m_%": -5.4,
+      "Ret_6m_%": 13.7,
+      "Sobre_SMA50": false,
+      "Dist_Max52w_%": -16.6,
+      "SMA50": 99.33,
+      "Dist_SMA50_%": -9.52,
+      "SMA200": 90.08,
+      "Dist_SMA200_%": -0.22,
+      "RSI": 40.5,
+      "Vol_rel": 1.06,
+      "VCP_valido": false,
       "RS_Score": 68.7,
-      "Radar_Score": 71.6
+      "Radar_Score": 35.7
     },
     {
       "Ticker": "JNJ",
@@ -5061,26 +5061,26 @@
     }
   ],
   "rs_por_sector": {
-    "Aeroespacial": 49.36666666666667,
+    "Aeroespacial": 49.43333333333334,
     "Agro": 29.066666666666666,
-    "Automotriz": 55.75833333333333,
+    "Automotriz": 55.791666666666664,
     "Bancos": 36.51428571428571,
-    "Consumo": 63.758974358974356,
+    "Consumo": 63.77692307692308,
     "Diversificado": 81.5,
     "ETF": 41.266666666666666,
-    "Energía": 41.325,
+    "Energía": 41.215625,
     "Fintech": 50.94117647058823,
-    "Materiales": 41.24666666666667,
+    "Materiales": 41.26,
     "Real Estate": 73.56666666666666,
-    "Salud": 72.50952380952381,
-    "Tecnología": 45.949999999999996,
+    "Salud": 72.52857142857142,
+    "Tecnología": 45.96212121212121,
     "Telecomunicaciones": 53.3,
-    "Transporte": 62.475
+    "Transporte": 62.575
   },
   "regimen_mercado": {
     "sano": true,
     "sin_datos": false,
-    "vix": 24.61,
+    "vix": 24.23,
     "motivo": null
   },
   "alertas": [
@@ -5133,7 +5133,7 @@
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 40.5,
       "Dist_Max52w_%": -39.6,
-      "RS_sector": 45.9,
+      "RS_sector": 46.0,
       "Var_SPY_dia_%": -1.11
     },
     {
@@ -5185,7 +5185,7 @@
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 56.0,
       "Dist_Max52w_%": -8.4,
-      "RS_sector": 45.9,
+      "RS_sector": 46.0,
       "Var_SPY_dia_%": -1.11
     },
     {
@@ -5290,7 +5290,7 @@
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 30.7,
       "Dist_Max52w_%": -29.9,
-      "RS_sector": 62.5,
+      "RS_sector": 62.6,
       "Var_SPY_dia_%": -1.11
     },
     {
@@ -5451,7 +5451,7 @@
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 33.9,
       "Dist_Max52w_%": -27.5,
-      "RS_sector": 45.9,
+      "RS_sector": 46.0,
       "Var_SPY_dia_%": -1.11
     },
     {
@@ -5504,7 +5504,7 @@
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 55.8,
       "Dist_Max52w_%": -20.4,
-      "RS_sector": 45.9,
+      "RS_sector": 46.0,
       "Var_SPY_dia_%": -1.11
     },
     {
@@ -5664,7 +5664,7 @@
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 73.7,
       "Dist_Max52w_%": -15.2,
-      "RS_sector": 45.9,
+      "RS_sector": 46.0,
       "Var_SPY_dia_%": -1.11
     },
     {
@@ -5692,7 +5692,7 @@
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 81.6,
       "Dist_Max52w_%": -6.0,
-      "RS_sector": 41.2,
+      "RS_sector": 41.3,
       "Var_SPY_dia_%": -1.11
     },
     {
@@ -5749,6 +5749,58 @@
       "Var_SPY_dia_%": -1.11
     },
     {
+      "Ticker": "SHEL",
+      "Sector": "Energía",
+      "Tipo": "tecnico",
+      "Estado": "🛑 Perdió EMA200 tras rebote — stop sugerido",
+      "Score": "1/7",
+      "Score_num": 1.0,
+      "Señales": [
+        "RSI diario sano"
+      ],
+      "VCP": {
+        "valido": false,
+        "contracciones_detectadas": 1,
+        "olas": [
+          {
+            "ola": 1,
+            "rango_%": 3.73,
+            "vol_prom": 5206536.0
+          },
+          {
+            "ola": 2,
+            "rango_%": 7.12,
+            "vol_prom": 5424175.0
+          },
+          {
+            "ola": 3,
+            "rango_%": 4.9,
+            "vol_prom": 4141551.0
+          },
+          {
+            "ola": 4,
+            "rango_%": 10.94,
+            "vol_prom": 4108546.0
+          }
+        ],
+        "motivo": "solo 1 contracción(es), se necesitan 2"
+      },
+      "RSI": 40.5,
+      "Vol_rel": 1.06,
+      "SMA21": 95.78,
+      "Precio": 89.88,
+      "fecha_evento": "2026-12-16T09:29:24.370044+00:00",
+      "Stop_sugerido": null,
+      "Señal técnica": "MANTENER",
+      "Recomendación final": "MANTENER",
+      "Ajustado por": "sin ajustes",
+      "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
+      "Radar_Score": 35.7,
+      "Dist_Max52w_%": -16.6,
+      "RS_sector": 41.2,
+      "Var_SPY_dia_%": -1.11
+    },
+    {
       "Ticker": "UAL",
       "Sector": "Transporte",
       "Tipo": "tecnico",
@@ -5797,7 +5849,7 @@
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 41.7,
       "Dist_Max52w_%": -20.0,
-      "RS_sector": 62.5,
+      "RS_sector": 62.6,
       "Var_SPY_dia_%": -1.11
     },
     {
@@ -5903,7 +5955,7 @@
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 75.4,
       "Dist_Max52w_%": -8.1,
-      "RS_sector": 41.2,
+      "RS_sector": 41.3,
       "Var_SPY_dia_%": -1.11
     },
     {
@@ -6092,7 +6144,7 @@
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 49.4,
       "Dist_Max52w_%": -4.2,
-      "RS_sector": 41.2,
+      "RS_sector": 41.3,
       "Var_SPY_dia_%": -1.11
     },
     {
@@ -6252,7 +6304,7 @@
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
       "Radar_Score": 73.0,
       "Dist_Max52w_%": -36.0,
-      "RS_sector": 45.9,
+      "RS_sector": 46.0,
       "Var_SPY_dia_%": -1.11
     },
     {
@@ -6384,7 +6436,7 @@
       "Recomendación final": "VENTA",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 71.6,
+      "Radar_Score": 71.8,
       "Dist_Max52w_%": -9.4,
       "RS_sector": 72.5,
       "Var_SPY_dia_%": -1.11
@@ -7309,8 +7361,8 @@
         "Ticker": "SHEL",
         "sin_datos": false,
         "Precio_real_ARS": 78750.0,
-        "Precio_teorico_ARS": 80944.74,
-        "Brecha_%": -2.71,
+        "Precio_teorico_ARS": 78839.55,
+        "Brecha_%": -0.11,
         "Estado": "Barato respecto al teórico",
         "Distorsion_relevante": false,
         "Ratio": 2
