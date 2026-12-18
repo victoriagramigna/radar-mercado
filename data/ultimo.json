@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-17T22:20:54.074304+00:00",
+  "generado_utc": "2026-12-18T00:29:31.323480+00:00",
   "proxima_corrida_estimada_utc": "2026-12-18T14:00:00+00:00",
   "tickers_ok": 265,
   "tickers_fallidos": [
@@ -20,7 +20,7 @@
   "corrida_degradada": false,
   "frescura_dato": {
     "fecha_ultimo_dato": "2026-12-17",
-    "gap_dias_habiles": 0,
+    "gap_dias_habiles": 1,
     "sospechoso": false
   },
   "ranking": [
@@ -5443,7 +5443,7 @@
       "Ticker": "TGT",
       "Sector": "Consumo",
       "Tipo": "tecnico",
-      "Estado": "🔨 Recién cruzó, sin confirmar",
+      "Estado": "✅ Confirmado",
       "Score": "0/7",
       "Score_num": 0.0,
       "Señales": [],
@@ -5478,7 +5478,7 @@
       "Vol_rel": 0.64,
       "SMA21": 169.5,
       "Precio": 163.19,
-      "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
+      "fecha_evento": "2026-12-18T00:29:31.323480+00:00",
       "Stop_sugerido": null,
       "Var_dia_%": null,
       "Señal técnica": "MANTENER",
