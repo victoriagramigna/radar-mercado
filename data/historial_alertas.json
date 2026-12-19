@@ -1,6 +1,6 @@
 {
   "XOM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-15T10:28:00.039742+00:00",
     "dias_verdes_consecutivos": 2,
@@ -11,7 +11,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "CVX": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T18:09:59.378085+00:00",
     "dias_verdes_consecutivos": 2,
@@ -22,7 +22,7 @@
     "fecha_evento_gap": "2026-10-10T00:46:59.829827+00:00"
   },
   "VIST": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-06T19:47:22.854515+00:00",
     "dias_verdes_consecutivos": 2,
@@ -33,7 +33,7 @@
     "fecha_evento_gap": "2026-10-12T14:31:24.041601+00:00"
   },
   "YPF": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-31T00:44:25.440018+00:00",
     "dias_verdes_consecutivos": 2,
@@ -44,7 +44,7 @@
     "fecha_evento_gap": "2026-10-12T14:31:24.041601+00:00"
   },
   "AAPL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-06T19:47:22.854515+00:00",
     "dias_verdes_consecutivos": 1,
@@ -55,7 +55,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "MSFT": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-11T06:19:11.611730+00:00",
     "dias_verdes_consecutivos": 1,
@@ -66,7 +66,7 @@
     "fecha_evento_gap": "2026-11-06T01:30:37.140725+00:00"
   },
   "NVDA": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-31T00:44:25.440018+00:00",
     "dias_verdes_consecutivos": 2,
@@ -77,7 +77,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "GOOGL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-22T13:31:20.141384+00:00",
     "dias_verdes_consecutivos": 0,
@@ -88,7 +88,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "JPM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-20T20:52:04.828662+00:00",
     "dias_verdes_consecutivos": 2,
@@ -99,7 +99,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "BMA": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -110,7 +110,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "GGAL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -121,7 +121,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "WFC": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
     "dias_verdes_consecutivos": 2,
@@ -132,7 +132,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "JNJ": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-12T11:01:25.023285+00:00",
     "dias_verdes_consecutivos": 2,
@@ -143,7 +143,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "PFE": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T18:09:59.378085+00:00",
     "dias_verdes_consecutivos": 2,
@@ -154,7 +154,7 @@
     "fecha_evento_gap": "2026-10-14T16:31:15.739553+00:00"
   },
   "MRK": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-09T05:39:50.933541+00:00",
     "dias_verdes_consecutivos": 2,
@@ -165,7 +165,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "WMT": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-10-12T13:01:52.179586+00:00",
     "dias_verdes_consecutivos": 2,
@@ -176,7 +176,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "KO": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-05T01:27:03.054405+00:00",
     "dias_verdes_consecutivos": 2,
@@ -187,7 +187,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "MELI": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-22T13:31:20.141384+00:00",
     "dias_verdes_consecutivos": 2,
@@ -198,7 +198,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "EWZ": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-28T18:35:45.065746+00:00",
     "dias_verdes_consecutivos": 2,
@@ -209,7 +209,7 @@
     "fecha_evento_gap": "2026-10-05T14:31:29.209201+00:00"
   },
   "XLE": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-15T10:28:00.039742+00:00",
     "dias_verdes_consecutivos": 2,
@@ -220,7 +220,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "XLK": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-16T22:41:12.533960+00:00",
     "dias_verdes_consecutivos": 0,
@@ -243,14 +243,14 @@
     "BBVA": "2026-11-11|gap_alcista|🚀 Gap alcista con macrotendencia",
     "HOOD": "2026-10-10|lider_soporte|📈 Líder apoyando en soporte",
     "QQQ": "2026-10-30|tecnico|🔨 Recién cruzó, sin confirmar",
-    "GM": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
+    "GM": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
     "SPXL": "2026-10-31|tecnico|⚠️ Sacudón, sin definición clara",
     "TEM": "2026-12-18|gap_alcista|🚀 Gap alcista con macrotendencia",
     "AMD": "2026-12-04|gap_alcista|🚀 Gap alcista con macrotendencia",
     "SPCE": "2026-11-14|tecnico|⚠️ Sacudón, sin definición clara",
     "ZM": "2026-11-13|tecnico|🔨 Recién cruzó, sin confirmar",
     "PAGS": "2026-10-07|tecnico|🔨 Recién cruzó, sin confirmar",
-    "ARM": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
+    "ARM": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
     "SNDK": "2026-10-30|gap_alcista|🚀 Gap alcista con macrotendencia",
     "ROKU": "2026-11-04|tecnico|🔨 Recién cruzó, sin confirmar",
     "CVS": "2026-11-13|tecnico|🔨 Recién cruzó, sin confirmar",
@@ -261,33 +261,33 @@
     "AEG": "2026-11-10|gap_alcista|🚀 Gap alcista con macrotendencia",
     "AVY": "2026-10-16|tecnico|✅ Confirmado",
     "BMNR": "2026-10-21|tecnico|✅ Confirmado",
-    "ECL": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
-    "HUT": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
+    "ECL": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
+    "HUT": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
     "MUX": "2026-09-21|tecnico|🔨 Recién cruzó, sin confirmar",
     "NMR": "2026-11-06|gap_alcista|🚀 Gap alcista con macrotendencia",
-    "RIOT": "2026-12-18|tecnico|✅ Confirmado",
+    "RIOT": "2026-12-19|tecnico|✅ Confirmado",
     "IBKR": "2026-12-18|tecnico|✅ Confirmado",
     "DIS": "2026-11-20|gap_alcista|🚀 Gap alcista con macrotendencia",
     "IBM": "2026-12-09|gap_alcista|🚀 Gap alcista con macrotendencia",
     "INTC": "2026-10-12|lider_soporte|📈 Líder apoyando en soporte",
     "MA": "2026-10-12|tecnico|✅ Confirmado",
     "META": "2026-10-14|gap_alcista|🚀 Gap alcista con macrotendencia",
-    "MRNA": "2026-12-18|tecnico|✅ Confirmado",
+    "MRNA": "2026-12-19|tecnico|✅ Confirmado",
     "ALAB": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
     "COIN": "2026-10-21|tecnico|🔨 Recién cruzó, sin confirmar",
     "HDB": "2026-11-20|gap_alcista|🚀 Gap alcista con macrotendencia",
     "HSBC": "2026-09-23|tecnico|🔨 Recién cruzó, sin confirmar",
     "MSTR": "2026-11-05|tecnico|✅ Confirmado",
     "RGTI": "2026-12-05|tecnico|⚠️ Sacudón, sin definición clara",
-    "AMZN": "2026-12-18|tecnico|✅ Confirmado",
-    "CRWD": "2026-12-18|tecnico|✅ Confirmado",
+    "AMZN": "2026-12-19|tecnico|✅ Confirmado",
+    "CRWD": "2026-12-19|tecnico|✅ Confirmado",
     "BB": "2026-11-28|tecnico|🔨 Recién cruzó, sin confirmar",
     "GLW": "2026-10-12|tecnico|⚠️ Sacudón, sin definición clara",
     "GSK": "2026-11-25|tecnico|🔨 Recién cruzó, sin confirmar",
     "TWLO": "2026-10-30|tecnico|⚠️ Sacudón, sin definición clara",
-    "CRWV": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
-    "QCOM": "2026-12-18|tecnico|✅ Confirmado",
-    "SPOT": "2026-11-06|gap_alcista|🚀 Gap alcista con macrotendencia",
+    "CRWV": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
+    "QCOM": "2026-12-19|tecnico|✅ Confirmado",
+    "SPOT": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
     "MRVL": "2026-10-30|tecnico|🔨 Recién cruzó, sin confirmar",
     "JCI": "2026-12-04|tecnico|🔨 Recién cruzó, sin confirmar",
     "C": "2026-09-29|tecnico|🔨 Recién cruzó, sin confirmar",
@@ -299,7 +299,7 @@
     "PLTR": "2026-12-02|gap_alcista|🚀 Gap alcista con macrotendencia",
     "WMT": "2026-10-10|tecnico|🔨 Recién cruzó, sin confirmar",
     "SLB": "2026-11-14|tecnico|🔨 Recién cruzó, sin confirmar",
-    "VRTX": "2026-12-18|tecnico|✅ Confirmado",
+    "VRTX": "2026-12-19|tecnico|✅ Confirmado",
     "ASTS": "2026-10-14|tecnico|✅ Confirmado",
     "LRCX": "2026-09-24|tecnico|⚠️ Sacudón, sin definición clara",
     "PM": "2026-10-06|tecnico|🔨 Recién cruzó, sin confirmar",
@@ -308,11 +308,11 @@
     "MP": "2026-09-22|tecnico|🔨 Recién cruzó, sin confirmar",
     "UL": "2026-10-16|tecnico|✅ Confirmado",
     "LLY": "2026-12-17|lider_soporte|📈 Líder apoyando en soporte",
-    "DHR": "2026-12-18|tecnico|✅ Confirmado",
+    "DHR": "2026-12-19|tecnico|✅ Confirmado",
     "BIIB": "2026-12-04|gap_alcista|🚀 Gap alcista con macrotendencia",
     "DE": "2026-09-24|gap_alcista|🚀 Gap alcista con macrotendencia",
-    "BRK-B": "2026-12-18|tecnico|✅ Confirmado",
-    "PANW": "2026-12-18|gap_alcista|🚀 Gap alcista con macrotendencia",
+    "BRK-B": "2026-12-19|tecnico|✅ Confirmado",
+    "PANW": "2026-12-19|gap_alcista|🚀 Gap alcista con macrotendencia",
     "MMM": "2026-12-16|lider_soporte|📈 Líder apoyando en soporte",
     "TXN": "2026-09-29|tecnico|🔨 Recién cruzó, sin confirmar",
     "MDLZ": "2026-11-06|gap_alcista|🚀 Gap alcista con macrotendencia",
@@ -324,56 +324,56 @@
     "PG": "2026-11-06|gap_alcista|🚀 Gap alcista con macrotendencia",
     "MSI": "2026-11-05|gap_alcista|🚀 Gap alcista con macrotendencia",
     "PYPL": "2026-12-15|tecnico|🛑 Perdió EMA200 tras rebote — stop sugerido",
-    "TM": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
+    "TM": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
     "TX": "2026-11-28|gap_alcista|🚀 Gap alcista con macrotendencia",
     "SNOW": "2026-12-01|gap_alcista|🚀 Gap alcista con macrotendencia",
     "ROST": "2026-11-05|tecnico|🔨 Recién cruzó, sin confirmar",
     "XYZ": "2026-12-02|tecnico|🔨 Recién cruzó, sin confirmar",
-    "DEO": "2026-12-18|lider_soporte|📈 Líder apoyando en soporte",
-    "KLAC": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
+    "DEO": "2026-12-19|lider_soporte|📈 Líder apoyando en soporte",
+    "KLAC": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
     "MDT": "2026-10-15|tecnico|✅ Confirmado",
-    "T": "2026-12-18|tecnico|✅ Confirmado",
+    "T": "2026-12-19|tecnico|✅ Confirmado",
     "AMAT": "2026-10-01|tecnico|🔨 Recién cruzó, sin confirmar",
     "TGT": "2026-11-06|tecnico|🔨 Recién cruzó, sin confirmar",
     "CAT": "2026-10-03|tecnico|🔨 Recién cruzó, sin confirmar",
     "ING": "2026-11-11|gap_alcista|🚀 Gap alcista con macrotendencia",
-    "GEV": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
+    "GEV": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
     "XLE": "2026-12-12|tecnico|🔻 Rompió piso (SMA200)",
-    "HMC": "2026-12-18|tecnico|✅ Confirmado",
+    "HMC": "2026-12-19|tecnico|✅ Confirmado",
     "AI": "2026-12-02|gap_alcista|🚀 Gap alcista con macrotendencia",
     "EBAY": "2026-11-24|lider_soporte|📈 Líder apoyando en soporte",
     "RBLX": "2026-11-24|tecnico|🔨 Recién cruzó, sin confirmar",
     "PBR": "2026-10-16|gap_alcista|🚀 Gap alcista con macrotendencia",
     "GLOB": "2026-11-25|tecnico|✅ Confirmado",
-    "CAH": "2026-12-18|lider_soporte|📈 Líder apoyando en soporte",
+    "CAH": "2026-12-19|lider_soporte|📈 Líder apoyando en soporte",
     "INFY": "2026-12-17|lider_soporte|📈 Líder apoyando en soporte",
     "URBN": "2026-11-24|tecnico|✅ Confirmado",
     "AAPL": "2026-12-10|lider_soporte|📈 Líder apoyando en soporte",
-    "TLN": "2026-12-18|gap_alcista|🚀 Gap alcista con macrotendencia",
-    "DOCU": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
+    "TLN": "2026-12-19|gap_alcista|🚀 Gap alcista con macrotendencia",
+    "DOCU": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
     "UNH": "2026-10-16|tecnico|✅ Confirmado",
     "SAP": "2026-11-18|lider_soporte|📈 Líder apoyando en soporte",
     "ORCL": "2026-10-31|tecnico|⚠️ Sacudón, sin definición clara",
-    "WDC": "2026-12-18|tecnico|🔻 Rompió piso (SMA200)",
+    "WDC": "2026-12-19|tecnico|🔻 Rompió piso (SMA200)",
     "EWZ": "2026-10-06|gap_alcista|🚀 Gap alcista con macrotendencia",
     "KB": "2026-12-09|tecnico|🔨 Recién cruzó, sin confirmar",
     "LIN": "2026-10-03|tecnico|✅ Confirmado",
     "NU": "2026-10-09|tecnico|✅ Confirmado",
     "UGP": "2026-10-20|gap_alcista|🚀 Gap alcista con macrotendencia",
-    "VST": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
+    "VST": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
     "VRSN": "2026-12-05|gap_alcista|🚀 Gap alcista con macrotendencia",
     "TEAM": "2026-10-20|gap_alcista|🚀 Gap alcista con macrotendencia",
     "HOG": "2026-12-11|lider_soporte|📈 Líder apoyando en soporte",
-    "NUE": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
+    "NUE": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
     "MO": "2026-12-16|lider_soporte|📈 Líder apoyando en soporte",
     "GPRK": "2026-10-29|lider_soporte|📈 Líder apoyando en soporte",
     "AGRO": "2026-10-14|tecnico|🔻 Rompió piso (SMA200)",
     "ARKK": "2026-10-15|tecnico|🔨 Recién cruzó, sin confirmar",
     "DELL": "2026-12-04|gap_alcista|🚀 Gap alcista con macrotendencia",
-    "UAL": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
+    "UAL": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
     "AVGO": "2026-12-12|tecnico|🔨 Recién cruzó, sin confirmar",
-    "HPQ": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
-    "NOK": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
+    "HPQ": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
+    "NOK": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
     "CRM": "2026-10-30|lider_soporte|📈 Líder apoyando en soporte",
     "CEG": "2026-12-03|tecnico|🔨 Recién cruzó, sin confirmar",
     "COP": "2026-10-06|tecnico|✅ Confirmado",
@@ -391,7 +391,7 @@
     "KO": "2026-12-12|lider_soporte|📈 Líder apoyando en soporte",
     "SCCO": "2026-10-22|tecnico|✅ Confirmado",
     "BAK": "2026-10-14|tecnico|🔨 Recién cruzó, sin confirmar",
-    "TJX": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
+    "TJX": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
     "NOW": "2026-10-16|gap_alcista|🚀 Gap alcista con macrotendencia",
     "TTE": "2026-12-02|tecnico|🔨 Recién cruzó, sin confirmar",
     "YPF": "2026-10-22|tecnico|✅ Confirmado",
@@ -405,7 +405,7 @@
     "PFE": "2026-10-14|gap_alcista|🚀 Gap alcista con macrotendencia",
     "WELL": "2026-10-16|tecnico|🔨 Recién cruzó, sin confirmar",
     "SHW": "2026-10-31|tecnico|🔨 Recién cruzó, sin confirmar",
-    "SPGI": "2026-12-18|tecnico|✅ Confirmado",
+    "SPGI": "2026-12-19|tecnico|✅ Confirmado",
     "ORLY": "2026-10-16|tecnico|✅ Confirmado",
     "ERIC": "2026-10-16|tecnico|🔨 Recién cruzó, sin confirmar",
     "NVS": "2026-12-16|tecnico|🔻 Rompió piso (SMA200)",
@@ -413,28 +413,28 @@
     "TMO": "2026-12-02|tecnico|🔨 Recién cruzó, sin confirmar",
     "NKE": "2026-11-27|tecnico|🔨 Recién cruzó, sin confirmar",
     "ABT": "2026-12-18|tecnico|🔻 Rompió piso (SMA200)",
-    "LMT": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
+    "LMT": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
     "NEM": "2026-11-06|tecnico|✅ Confirmado",
-    "TSLA": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
+    "TSLA": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
     "B": "2026-11-10|tecnico|🔨 Recién cruzó, sin confirmar",
     "AAP": "2026-10-21|tecnico|🔨 Recién cruzó, sin confirmar",
     "SBUX": "2026-10-20|tecnico|✅ Confirmado",
     "TRIP": "2026-11-04|tecnico|✅ Confirmado",
     "AXP": "2026-12-10|tecnico|✅ Confirmado",
-    "HON": "2026-12-18|tecnico|✅ Confirmado",
+    "HON": "2026-12-19|tecnico|✅ Confirmado",
     "ASR": "2026-12-04|tecnico|🔻 Rompió piso (SMA200)",
     "ADBE": "2026-10-21|tecnico|🔨 Recién cruzó, sin confirmar",
     "EFX": "2026-12-11|tecnico|🔻 Rompió piso (SMA200)",
     "RTX": "2026-11-24|tecnico|🔨 Recién cruzó, sin confirmar",
     "BKR": "2026-10-29|tecnico|🔨 Recién cruzó, sin confirmar",
-    "CCL": "2026-12-18|gap_alcista|🚀 Gap alcista con macrotendencia",
+    "CCL": "2026-12-19|gap_alcista|🚀 Gap alcista con macrotendencia",
     "AAL": "2026-11-04|tecnico|🔨 Recién cruzó, sin confirmar",
     "DECK": "2026-11-06|tecnico|✅ Confirmado",
     "RACE": "2026-12-16|tecnico|⚠️ Sacudón, sin definición clara",
     "JD": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
     "FSLR": "2026-11-06|tecnico|🔨 Recién cruzó, sin confirmar",
     "COST": "2026-12-16|lider_soporte|📈 Líder apoyando en soporte",
-    "BKNG": "2026-12-18|tecnico|✅ Confirmado",
+    "BKNG": "2026-12-19|tecnico|✅ Confirmado",
     "CAR": "2026-12-11|tecnico|🔻 Rompió piso (SMA200)",
     "HSY": "2026-11-06|tecnico|🔨 Recién cruzó, sin confirmar",
     "LVS": "2026-11-06|tecnico|🔨 Recién cruzó, sin confirmar",
@@ -446,13 +446,13 @@
     "HWM": "2026-11-28|tecnico|🔨 Recién cruzó, sin confirmar",
     "PLD": "2026-12-09|tecnico|🔨 Recién cruzó, sin confirmar",
     "F": "2026-12-05|tecnico|🔨 Recién cruzó, sin confirmar",
-    "PEP": "2026-12-18|tecnico|✅ Confirmado",
-    "O": "2026-12-18|tecnico|🔻 Rompió piso (SMA200)",
-    "GGAL": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar",
-    "TMUS": "2026-12-18|tecnico|🔨 Recién cruzó, sin confirmar"
+    "PEP": "2026-12-19|tecnico|✅ Confirmado",
+    "O": "2026-12-19|tecnico|🔻 Rompió piso (SMA200)",
+    "GGAL": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar",
+    "TMUS": "2026-12-19|tecnico|🔨 Recién cruzó, sin confirmar"
   },
   "TSLA": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -463,7 +463,7 @@
     "fecha_evento_gap": "2026-12-01T03:25:08.414325+00:00"
   },
   "QQQ": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-14T01:25:43.950274+00:00",
     "dias_verdes_consecutivos": 0,
@@ -474,7 +474,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "BABA": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-24T05:17:49.942161+00:00",
     "dias_verdes_consecutivos": 2,
@@ -485,7 +485,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "OKLO": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-16T19:31:41.135191+00:00",
     "dias_verdes_consecutivos": 0,
@@ -496,7 +496,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "JMIA": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-16T19:31:41.135191+00:00",
     "dias_verdes_consecutivos": 0,
@@ -507,7 +507,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "SATL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-14T13:01:39.765621+00:00",
     "dias_verdes_consecutivos": 0,
@@ -518,7 +518,7 @@
     "fecha_evento_gap": "2026-09-29T00:07:21.077711+00:00"
   },
   "CRWV": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -529,7 +529,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "TEM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -540,7 +540,7 @@
     "fecha_evento_gap": "2026-12-17T18:09:59.378085+00:00"
   },
   "LAC": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-16T19:31:41.135191+00:00",
     "dias_verdes_consecutivos": 0,
@@ -551,7 +551,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "AMD": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -562,7 +562,7 @@
     "fecha_evento_gap": "2026-12-03T20:59:36.559890+00:00"
   },
   "TSM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-17T21:27:47.000684+00:00",
     "dias_verdes_consecutivos": 0,
@@ -573,7 +573,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "QCOM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -584,7 +584,7 @@
     "fecha_evento_gap": "2026-09-29T00:07:21.077711+00:00"
   },
   "GLOB": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
     "dias_verdes_consecutivos": 2,
@@ -595,7 +595,7 @@
     "fecha_evento_gap": "2026-11-06T01:01:51.374212+00:00"
   },
   "ADBE": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-24T05:17:49.942161+00:00",
     "dias_verdes_consecutivos": 2,
@@ -606,7 +606,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "SHOP": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-15T10:28:00.039742+00:00",
     "dias_verdes_consecutivos": 2,
@@ -617,7 +617,7 @@
     "fecha_evento_gap": "2026-12-08T02:43:31.123295+00:00"
   },
   "ZM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-11T06:19:11.611730+00:00",
     "dias_verdes_consecutivos": 0,
@@ -628,7 +628,7 @@
     "fecha_evento_gap": "2026-10-09T19:31:14.143383+00:00"
   },
   "AMZN": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -639,7 +639,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "UBER": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-17T03:46:59.903081+00:00",
     "dias_verdes_consecutivos": 2,
@@ -650,7 +650,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "NFLX": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-16T19:31:41.135191+00:00",
     "dias_verdes_consecutivos": 0,
@@ -661,7 +661,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "TGT": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T00:29:31.323480+00:00",
     "dias_verdes_consecutivos": 2,
@@ -672,7 +672,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "ABNB": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-06T23:53:23.762003+00:00",
     "dias_verdes_consecutivos": 2,
@@ -683,7 +683,7 @@
     "fecha_evento_gap": "2026-12-12T06:17:04.130127+00:00"
   },
   "HOOD": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-20T13:01:38.239263+00:00",
     "dias_verdes_consecutivos": 0,
@@ -694,7 +694,7 @@
     "fecha_evento_gap": "2026-09-21T13:33:45.902232+00:00"
   },
   "PYPL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T18:09:59.378085+00:00",
     "dias_verdes_consecutivos": 2,
@@ -705,7 +705,7 @@
     "fecha_evento_gap": "2026-09-29T00:07:21.077711+00:00"
   },
   "V": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-06T01:30:37.140725+00:00",
     "dias_verdes_consecutivos": 2,
@@ -716,7 +716,7 @@
     "fecha_evento_gap": "2026-11-06T01:30:37.140725+00:00"
   },
   "XYZ": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-12T06:17:04.130127+00:00",
     "dias_verdes_consecutivos": 2,
@@ -727,7 +727,7 @@
     "fecha_evento_gap": "2026-11-11T01:13:20.194504+00:00"
   },
   "SPGI": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -738,7 +738,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "C": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-06T01:01:51.374212+00:00",
     "dias_verdes_consecutivos": 2,
@@ -749,7 +749,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "GM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -760,7 +760,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "F": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
     "dias_verdes_consecutivos": 2,
@@ -771,7 +771,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "VALE": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-10-05T14:01:47.132433+00:00",
     "dias_verdes_consecutivos": 2,
@@ -782,7 +782,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "B": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-12T20:35:06.097101+00:00",
     "dias_verdes_consecutivos": 0,
@@ -793,7 +793,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "TEN": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T18:09:59.378085+00:00",
     "dias_verdes_consecutivos": 0,
@@ -804,7 +804,7 @@
     "fecha_evento_gap": "2026-10-13T20:01:28.391130+00:00"
   },
   "T": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
     "dias_verdes_consecutivos": 2,
@@ -815,7 +815,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "AAL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
     "dias_verdes_consecutivos": 2,
@@ -826,7 +826,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "BIOX": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-09-25T20:31:24.119036+00:00",
     "dias_verdes_consecutivos": 2,
@@ -837,7 +837,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "ARKK": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
     "dias_verdes_consecutivos": 1,
@@ -848,7 +848,7 @@
     "fecha_evento_gap": "2026-10-07T00:39:40.594006+00:00"
   },
   "BRK-B": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -859,7 +859,7 @@
     "fecha_evento_gap": "2026-11-06T01:30:37.140725+00:00"
   },
   "DOW": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-24T00:30:43.869058+00:00",
     "dias_verdes_consecutivos": 2,
@@ -870,7 +870,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "LAR": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-16T19:31:41.135191+00:00",
     "dias_verdes_consecutivos": 0,
@@ -881,7 +881,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "BBD": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-28T18:35:45.065746+00:00",
     "dias_verdes_consecutivos": 2,
@@ -892,7 +892,7 @@
     "fecha_evento_gap": "2026-10-08T00:57:50.637657+00:00"
   },
   "FSLR": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-06T19:47:22.854515+00:00",
     "dias_verdes_consecutivos": 2,
@@ -903,7 +903,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "GPRK": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-06T19:47:22.854515+00:00",
     "dias_verdes_consecutivos": 0,
@@ -914,7 +914,7 @@
     "fecha_evento_gap": "2026-10-12T19:31:21.211339+00:00"
   },
   "LLY": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-30T00:56:07.062547+00:00",
     "dias_verdes_consecutivos": 2,
@@ -925,7 +925,7 @@
     "fecha_evento_gap": "2026-10-30T18:21:17.609378+00:00"
   },
   "NIO": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-16T19:31:41.135191+00:00",
     "dias_verdes_consecutivos": 0,
@@ -936,7 +936,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "NU": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-28T18:35:45.065746+00:00",
     "dias_verdes_consecutivos": 2,
@@ -947,7 +947,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "PAGS": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-28T18:35:45.065746+00:00",
     "dias_verdes_consecutivos": 2,
@@ -958,7 +958,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "PEP": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -969,7 +969,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "PLTR": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-17T01:46:27.433372+00:00",
     "dias_verdes_consecutivos": 2,
@@ -980,7 +980,7 @@
     "fecha_evento_gap": "2026-12-02T11:29:39.656551+00:00"
   },
   "RIO": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-15T13:31:21.599930+00:00",
     "dias_verdes_consecutivos": 2,
@@ -991,7 +991,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "SPCE": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-24T05:17:49.942161+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1002,7 +1002,7 @@
     "fecha_evento_gap": "2026-09-23T13:01:45.984673+00:00"
   },
   "SPOT": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
     "dias_verdes_consecutivos": 1,
@@ -1013,7 +1013,7 @@
     "fecha_evento_gap": "2026-11-06T01:01:51.374212+00:00"
   },
   "SPXL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-17T21:27:47.000684+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1024,7 +1024,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "UNH": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-20T20:52:04.828662+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1035,7 +1035,7 @@
     "fecha_evento_gap": "2026-10-09T19:01:30.130531+00:00"
   },
   "URA": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-09-23T13:01:45.984673+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1046,7 +1046,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "TGS": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1057,7 +1057,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "PAM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1068,7 +1068,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "SUPV": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-16T19:31:41.135191+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1079,7 +1079,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "BBAR": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-16T19:31:41.135191+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1090,7 +1090,7 @@
     "fecha_evento_gap": "2026-09-18T01:19:17.688708+00:00"
   },
   "BBVA": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-24T00:30:43.869058+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1101,7 +1101,7 @@
     "fecha_evento_gap": "2026-11-11T01:13:20.194504+00:00"
   },
   "TX": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-10T09:30:39.443135+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1112,7 +1112,7 @@
     "fecha_evento_gap": "2026-11-27T21:45:45.890078+00:00"
   },
   "ARM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
     "dias_verdes_consecutivos": 1,
@@ -1123,7 +1123,7 @@
     "fecha_evento_gap": "2026-09-23T19:01:41.323297+00:00"
   },
   "AVGO": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-17T01:46:27.433372+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1134,7 +1134,7 @@
     "fecha_evento_gap": "2026-09-20T12:52:00.393901+00:00"
   },
   "IREN": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-10-06T20:01:45.391618+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1145,7 +1145,7 @@
     "fecha_evento_gap": "2026-09-23T15:01:49.182157+00:00"
   },
   "TXN": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1156,7 +1156,7 @@
     "fecha_evento_gap": "2026-09-20T12:52:00.393901+00:00"
   },
   "AMAT": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-16T13:31:18.404981+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1167,7 +1167,7 @@
     "fecha_evento_gap": "2026-09-20T12:52:00.393901+00:00"
   },
   "SNDK": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-31T00:44:25.440018+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1178,7 +1178,7 @@
     "fecha_evento_gap": "2026-10-30T00:56:07.062547+00:00"
   },
   "EDN": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
     "dias_verdes_consecutivos": 1,
@@ -1189,7 +1189,7 @@
     "fecha_evento_gap": "2026-09-20T12:52:00.393901+00:00"
   },
   "KLAC": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -1200,7 +1200,7 @@
     "fecha_evento_gap": "2026-09-20T12:52:00.393901+00:00"
   },
   "DELL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-08T02:43:31.123295+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1211,7 +1211,7 @@
     "fecha_evento_gap": "2026-12-03T15:27:25.419708+00:00"
   },
   "WDC": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "deterioro",
     "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1222,7 +1222,7 @@
     "fecha_evento_gap": "2026-09-20T12:52:00.393901+00:00"
   },
   "GEV": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -1233,7 +1233,7 @@
     "fecha_evento_gap": "2026-09-20T12:52:00.393901+00:00"
   },
   "TLN": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-25T22:04:49.014754+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1244,7 +1244,7 @@
     "fecha_evento_gap": "2026-12-17T18:09:59.378085+00:00"
   },
   "MS": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-06T01:01:51.374212+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1255,7 +1255,7 @@
     "fecha_evento_gap": "2026-09-20T12:52:00.393901+00:00"
   },
   "IBKR": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1266,7 +1266,7 @@
     "fecha_evento_gap": "2026-09-20T12:52:00.393901+00:00"
   },
   "WELL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-10-31T00:44:25.440018+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1277,7 +1277,7 @@
     "fecha_evento_gap": "2026-09-20T12:52:00.393901+00:00"
   },
   "PLD": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1288,7 +1288,7 @@
     "fecha_evento_gap": "2026-09-20T12:52:00.393901+00:00"
   },
   "LIN": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T18:09:59.378085+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1299,7 +1299,7 @@
     "fecha_evento_gap": "2026-09-20T12:52:00.393901+00:00"
   },
   "SHW": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T18:09:59.378085+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1310,7 +1310,7 @@
     "fecha_evento_gap": "2026-09-20T12:52:00.393901+00:00"
   },
   "BP": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-15T10:28:00.039742+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1321,7 +1321,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "CAT": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-14T13:31:19.616455+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1332,7 +1332,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "CL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-17T03:46:59.903081+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1343,7 +1343,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "COST": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -1354,7 +1354,7 @@
     "fecha_evento_gap": "2026-11-04T20:12:58.365604+00:00"
   },
   "CRM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-18T21:01:41.630531+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1365,7 +1365,7 @@
     "fecha_evento_gap": "2026-10-22T18:31:18.299430+00:00"
   },
   "CRWD": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1376,7 +1376,7 @@
     "fecha_evento_gap": "2026-10-06T15:31:41.959152+00:00"
   },
   "DE": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T18:09:59.378085+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1387,7 +1387,7 @@
     "fecha_evento_gap": "2026-09-23T14:01:42.384153+00:00"
   },
   "DHR": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1398,7 +1398,7 @@
     "fecha_evento_gap": "2026-10-21T18:31:18.806023+00:00"
   },
   "EBAY": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-11T06:19:11.611730+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1409,7 +1409,7 @@
     "fecha_evento_gap": "2026-11-06T01:01:51.374212+00:00"
   },
   "ETSY": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1420,7 +1420,7 @@
     "fecha_evento_gap": "2026-11-06T01:01:51.374212+00:00"
   },
   "GS": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-13T20:12:15.061818+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1431,7 +1431,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "IBM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-02T11:29:39.656551+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1442,7 +1442,7 @@
     "fecha_evento_gap": "2026-12-08T23:52:09.829842+00:00"
   },
   "INTC": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-31T00:44:25.440018+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1453,7 +1453,7 @@
     "fecha_evento_gap": "2026-09-24T19:01:43.215189+00:00"
   },
   "ISRG": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-28T03:16:35.135608+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1464,7 +1464,7 @@
     "fecha_evento_gap": "2026-11-06T01:01:51.374212+00:00"
   },
   "MA": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-10-12T13:01:52.179586+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1475,7 +1475,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "MCD": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-10-28T18:35:45.065746+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1486,7 +1486,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "MDLZ": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-06T01:30:37.140725+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1497,7 +1497,7 @@
     "fecha_evento_gap": "2026-11-06T01:30:37.140725+00:00"
   },
   "META": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1508,7 +1508,7 @@
     "fecha_evento_gap": "2026-10-14T00:16:21.874681+00:00"
   },
   "MMM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1519,7 +1519,7 @@
     "fecha_evento_gap": "2026-11-06T01:01:51.374212+00:00"
   },
   "MRNA": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1530,7 +1530,7 @@
     "fecha_evento_gap": "2026-11-11T01:13:20.194504+00:00"
   },
   "MRVL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-04T20:12:58.365604+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1541,7 +1541,7 @@
     "fecha_evento_gap": "2026-10-08T00:57:50.637657+00:00"
   },
   "MU": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-17T01:46:27.433372+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1552,7 +1552,7 @@
     "fecha_evento_gap": "2026-10-28T18:35:45.065746+00:00"
   },
   "NKE": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-27T21:45:45.890078+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1563,7 +1563,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "NOW": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-02T22:02:24.020832+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1574,10 +1574,10 @@
     "fecha_evento_gap": "2026-10-15T14:31:20.517188+00:00"
   },
   "ORCL": {
-    "ultima_fecha": "2026-12-18",
-    "estado": "recien_cruzo",
-    "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
-    "dias_verdes_consecutivos": 1,
+    "ultima_fecha": "2026-12-19",
+    "estado": "confirmado",
+    "fecha_evento": "2026-12-19T00:25:12.089449+00:00",
+    "dias_verdes_consecutivos": 2,
     "precio": 120.46,
     "lider_soporte_activo": false,
     "fecha_evento_lider": "2026-09-20T17:43:08.881162+00:00",
@@ -1585,7 +1585,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "OXY": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-04T21:17:36.881789+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1596,7 +1596,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "PANW": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-04T08:45:59.465535+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1607,7 +1607,7 @@
     "fecha_evento_gap": "2026-12-18T17:56:55.214831+00:00"
   },
   "PATH": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-06T01:01:51.374212+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1618,7 +1618,7 @@
     "fecha_evento_gap": "2026-10-15T19:01:34.439470+00:00"
   },
   "PG": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-22T19:01:32.999485+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1629,7 +1629,7 @@
     "fecha_evento_gap": "2026-11-06T01:01:51.374212+00:00"
   },
   "PINS": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-12T06:17:04.130127+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1640,7 +1640,7 @@
     "fecha_evento_gap": "2026-10-20T18:31:20.014510+00:00"
   },
   "PSX": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-20T17:43:08.881162+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1651,7 +1651,7 @@
     "fecha_evento_gap": "2026-10-14T13:01:39.765621+00:00"
   },
   "RBLX": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-24T22:52:03.898453+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1673,7 +1673,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "ROST": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-02T11:29:39.656551+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1684,7 +1684,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "SBUX": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -1695,7 +1695,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "SHEL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T18:09:59.378085+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1706,7 +1706,7 @@
     "fecha_evento_gap": "2026-10-20T00:18:04.456428+00:00"
   },
   "SLB": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-04T21:17:36.881789+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1717,7 +1717,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "SNAP": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "sacudon",
     "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1728,7 +1728,7 @@
     "fecha_evento_gap": "2026-10-22T16:01:30.533633+00:00"
   },
   "SNOW": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-15T10:28:00.039742+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1739,7 +1739,7 @@
     "fecha_evento_gap": "2026-12-01T03:25:08.414325+00:00"
   },
   "TEAM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-04T21:17:36.881789+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1750,7 +1750,7 @@
     "fecha_evento_gap": "2026-10-20T18:01:37.171478+00:00"
   },
   "TJX": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -1761,7 +1761,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "TTE": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-15T10:28:00.039742+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1772,7 +1772,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "UAL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -1783,7 +1783,7 @@
     "fecha_evento_gap": "2026-10-06T14:01:45.622992+00:00"
   },
   "UNP": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T01:46:27.433372+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1794,7 +1794,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "UPST": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-20T17:43:08.881162+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1805,7 +1805,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "USB": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-04T21:17:36.881789+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1816,7 +1816,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "VRTX": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1827,7 +1827,7 @@
     "fecha_evento_gap": "2026-09-20T17:43:08.881162+00:00"
   },
   "CVS": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-17T21:27:47.000684+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1838,7 +1838,7 @@
     "fecha_evento_gap": "2026-10-14T18:31:16.608472+00:00"
   },
   "DIS": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-05T01:27:03.054405+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1849,7 +1849,7 @@
     "fecha_evento_gap": "2026-11-20T02:16:26.207924+00:00"
   },
   "AAP": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-06T01:01:51.374212+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1860,7 +1860,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "ABBV": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-20T18:08:05.982142+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1871,7 +1871,7 @@
     "fecha_evento_gap": "2026-11-24T22:52:03.898453+00:00"
   },
   "ABT": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1882,7 +1882,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "ACN": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-24T05:17:49.942161+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1893,7 +1893,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "ADI": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-03T15:27:25.419708+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1904,7 +1904,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "ADP": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-22T20:31:16.727733+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1915,7 +1915,7 @@
     "fecha_evento_gap": "2026-10-22T20:31:16.727733+00:00"
   },
   "AEG": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-12T06:17:04.130127+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1926,7 +1926,7 @@
     "fecha_evento_gap": "2026-11-09T22:49:00.392964+00:00"
   },
   "AEM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-12T06:17:04.130127+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1937,7 +1937,7 @@
     "fecha_evento_gap": "2026-09-22T20:23:05.595632+00:00"
   },
   "AI": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-04T21:17:36.881789+00:00",
     "dias_verdes_consecutivos": 0,
@@ -1948,7 +1948,7 @@
     "fecha_evento_gap": "2026-12-02T11:29:39.656551+00:00"
   },
   "AIG": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-12T06:17:04.130127+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1959,7 +1959,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "ALAB": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1970,7 +1970,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "ASR": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-04T21:17:36.881789+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1981,7 +1981,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "ASTS": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-10-12T14:01:35.193085+00:00",
     "dias_verdes_consecutivos": 2,
@@ -1992,7 +1992,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "AVY": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T18:09:59.378085+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2003,7 +2003,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "AXP": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-09T05:39:50.933541+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2014,7 +2014,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "AZN": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T01:46:27.433372+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2025,7 +2025,7 @@
     "fecha_evento_gap": "2026-12-02T16:46:03.553354+00:00"
   },
   "BA": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-20T18:08:05.982142+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2036,7 +2036,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "BAC": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-30T13:01:47.332785+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2047,7 +2047,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "BAK": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-10-19T14:31:18.545458+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2058,7 +2058,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "BB": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-01T03:25:08.414325+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2069,7 +2069,7 @@
     "fecha_evento_gap": "2026-09-21T14:26:19.800811+00:00"
   },
   "BCS": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-30T13:01:47.332785+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2080,7 +2080,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "BHP": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-17T21:27:47.000684+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2091,7 +2091,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "BIDU": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-20T18:08:05.982142+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2102,7 +2102,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "BIIB": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-20T18:08:05.982142+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2113,7 +2113,7 @@
     "fecha_evento_gap": "2026-12-03T15:27:25.419708+00:00"
   },
   "BKNG": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2124,7 +2124,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "BKR": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-30T18:21:17.609378+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2135,7 +2135,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "BMNR": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-10-21T20:01:30.170160+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2146,7 +2146,7 @@
     "fecha_evento_gap": "2026-09-23T13:01:45.984673+00:00"
   },
   "BMY": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-16T21:28:50.411047+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2157,7 +2157,7 @@
     "fecha_evento_gap": "2026-10-21T23:59:18.917370+00:00"
   },
   "BX": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-08T02:43:31.123295+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2168,7 +2168,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "CAH": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-20T13:01:38.239263+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2179,7 +2179,7 @@
     "fecha_evento_gap": "2026-11-06T01:01:51.374212+00:00"
   },
   "CAR": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-12T06:17:04.130127+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2190,7 +2190,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "CCJ": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-20T18:08:05.982142+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2201,7 +2201,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "CCL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-27T18:30:01.396841+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2212,7 +2212,7 @@
     "fecha_evento_gap": "2026-12-18T17:56:55.214831+00:00"
   },
   "CDE": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-30T13:01:47.332785+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2223,7 +2223,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "CEG": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2234,7 +2234,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "COIN": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-10-21T19:01:34.352090+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2245,7 +2245,7 @@
     "fecha_evento_gap": "2026-09-23T13:01:45.984673+00:00"
   },
   "COP": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T18:09:59.378085+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2256,7 +2256,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "DECK": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-10T09:30:39.443135+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2267,7 +2267,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "DEO": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-06T01:01:51.374212+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2278,7 +2278,7 @@
     "fecha_evento_gap": "2026-12-02T16:46:03.553354+00:00"
   },
   "DOCU": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -2289,7 +2289,7 @@
     "fecha_evento_gap": "2026-12-05T02:53:15.203838+00:00"
   },
   "ECL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -2300,7 +2300,7 @@
     "fecha_evento_gap": "2026-11-06T01:01:51.374212+00:00"
   },
   "EFX": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-12T06:17:04.130127+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2311,7 +2311,7 @@
     "fecha_evento_gap": "2026-11-04T01:18:36.838003+00:00"
   },
   "EQNR": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-15T10:28:00.039742+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2322,7 +2322,7 @@
     "fecha_evento_gap": "2026-10-27T00:24:00.799817+00:00"
   },
   "ERIC": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-12T06:17:04.130127+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2333,7 +2333,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "GLW": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-14T13:01:39.765621+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2344,7 +2344,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "GRMN": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-03T20:59:36.559890+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2355,7 +2355,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "GSK": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-16T21:28:50.411047+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2366,7 +2366,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "GT": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-20T18:08:05.982142+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2377,7 +2377,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "HAL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-05T02:53:15.203838+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2388,7 +2388,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "HD": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T01:46:27.433372+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2399,7 +2399,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "HDB": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-16T22:41:12.533960+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2410,7 +2410,7 @@
     "fecha_evento_gap": "2026-11-20T20:52:04.828662+00:00"
   },
   "HL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-30T13:01:47.332785+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2421,7 +2421,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "HMC": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2432,7 +2432,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "HMY": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-12T20:35:06.097101+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2443,7 +2443,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "HOG": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-30T00:56:07.062547+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2454,7 +2454,7 @@
     "fecha_evento_gap": "2026-11-06T01:01:51.374212+00:00"
   },
   "HON": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2465,7 +2465,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "HPQ": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
     "dias_verdes_consecutivos": 1,
@@ -2476,7 +2476,7 @@
     "fecha_evento_gap": "2026-10-06T14:31:38.345877+00:00"
   },
   "HSBC": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-27T18:30:01.396841+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2487,7 +2487,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "HSY": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T18:09:59.378085+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2498,7 +2498,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "HUT": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -2509,7 +2509,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "HWM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-01T03:25:08.414325+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2520,7 +2520,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "IBN": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-06T01:01:51.374212+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2531,7 +2531,7 @@
     "fecha_evento_gap": "2026-11-06T01:01:51.374212+00:00"
   },
   "INFY": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-16T21:28:50.411047+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2542,7 +2542,7 @@
     "fecha_evento_gap": "2026-11-25T22:04:49.014754+00:00"
   },
   "ING": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-20T20:52:04.828662+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2553,7 +2553,7 @@
     "fecha_evento_gap": "2026-11-11T01:13:20.194504+00:00"
   },
   "IP": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-03T20:59:36.559890+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2564,7 +2564,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "JCI": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-08T23:52:09.829842+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2575,7 +2575,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "JD": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "sacudon",
     "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2586,7 +2586,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "KB": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-15T10:28:00.039742+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2597,7 +2597,7 @@
     "fecha_evento_gap": "2026-11-13T20:12:15.061818+00:00"
   },
   "KMB": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2608,7 +2608,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "LMT": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -2619,7 +2619,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "LRCX": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-16T13:31:18.404981+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2630,7 +2630,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "LVS": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-06T19:47:22.854515+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2641,7 +2641,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "LYG": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-02T22:02:24.020832+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2652,7 +2652,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "MDT": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-12T06:17:04.130127+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2663,7 +2663,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "MO": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2674,7 +2674,7 @@
     "fecha_evento_gap": "2026-10-31T00:44:25.440018+00:00"
   },
   "MOS": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-02T16:46:03.553354+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2685,7 +2685,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "MP": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-03T15:27:25.419708+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2696,7 +2696,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "MSI": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-05T01:27:03.054405+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2707,7 +2707,7 @@
     "fecha_evento_gap": "2026-11-05T20:25:44.147976+00:00"
   },
   "MSTR": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-03T02:53:25.951241+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2718,7 +2718,7 @@
     "fecha_evento_gap": "2026-10-21T17:01:31.891558+00:00"
   },
   "MUX": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-09-29T14:01:43.631998+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2729,7 +2729,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "NEE": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-12T06:17:04.130127+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2740,7 +2740,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "NEM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-12T06:17:04.130127+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2751,7 +2751,7 @@
     "fecha_evento_gap": "2026-10-16T14:31:22.560658+00:00"
   },
   "NGG": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-17T18:09:59.378085+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2762,7 +2762,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "NMR": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-04T21:17:36.881789+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2773,7 +2773,7 @@
     "fecha_evento_gap": "2026-11-06T01:01:51.374212+00:00"
   },
   "NOK": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -2784,7 +2784,7 @@
     "fecha_evento_gap": "2026-10-08T00:57:50.637657+00:00"
   },
   "NUE": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -2795,7 +2795,7 @@
     "fecha_evento_gap": "2026-10-05T14:31:29.209201+00:00"
   },
   "NVO": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "sacudon",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2806,7 +2806,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "NVS": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-16T21:28:50.411047+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2817,7 +2817,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "NXE": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-09-23T13:01:45.984673+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2828,7 +2828,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "O": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "deterioro",
     "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2839,7 +2839,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "ORLY": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-16T21:28:50.411047+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2850,7 +2850,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "PAAS": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-23T13:31:33.326076+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2861,7 +2861,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "PBR": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-06T23:53:23.762003+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2872,7 +2872,7 @@
     "fecha_evento_gap": "2026-10-16T19:31:16.707038+00:00"
   },
   "PCAR": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2883,7 +2883,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "PDD": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-16T21:28:50.411047+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2894,7 +2894,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "PM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-12T06:17:04.130127+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2905,7 +2905,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "RACE": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-17T18:09:59.378085+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2916,7 +2916,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "RGTI": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2927,7 +2927,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "RIOT": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-17T01:46:27.433372+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2938,7 +2938,7 @@
     "fecha_evento_gap": "2026-09-23T18:31:30.849467+00:00"
   },
   "RKLB": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2949,7 +2949,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "RTX": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-24T22:52:03.898453+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2960,7 +2960,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "SAP": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-12T06:17:04.130127+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2971,7 +2971,7 @@
     "fecha_evento_gap": "2026-11-04T20:12:58.365604+00:00"
   },
   "SCCO": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-31T00:44:25.440018+00:00",
     "dias_verdes_consecutivos": 2,
@@ -2982,7 +2982,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "SE": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-09-20T18:08:05.982142+00:00",
     "dias_verdes_consecutivos": 0,
@@ -2993,7 +2993,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "SONY": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-10-12T13:01:52.179586+00:00",
     "dias_verdes_consecutivos": 2,
@@ -3004,7 +3004,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "TM": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -3015,7 +3015,7 @@
     "fecha_evento_gap": "2026-11-05T20:25:44.147976+00:00"
   },
   "TMO": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
     "dias_verdes_consecutivos": 2,
@@ -3026,7 +3026,7 @@
     "fecha_evento_gap": "2026-11-11T01:13:20.194504+00:00"
   },
   "TMUS": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -3037,7 +3037,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "TRIP": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-02T22:02:24.020832+00:00",
     "dias_verdes_consecutivos": 2,
@@ -3048,7 +3048,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "TV": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-25T04:08:31.763185+00:00",
     "dias_verdes_consecutivos": 2,
@@ -3059,7 +3059,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "TWLO": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-17T21:27:47.000684+00:00",
     "dias_verdes_consecutivos": 0,
@@ -3070,7 +3070,7 @@
     "fecha_evento_gap": "2026-10-03T00:27:24.411577+00:00"
   },
   "UGP": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "deterioro",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 0,
@@ -3081,7 +3081,7 @@
     "fecha_evento_gap": "2026-10-20T16:01:35.054862+00:00"
   },
   "UL": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-25T04:08:31.763185+00:00",
     "dias_verdes_consecutivos": 2,
@@ -3092,7 +3092,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "URBN": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-12-02T11:29:39.656551+00:00",
     "dias_verdes_consecutivos": 2,
@@ -3103,7 +3103,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "VRSN": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-11-04T00:18:44.949547+00:00",
     "dias_verdes_consecutivos": 2,
@@ -3114,7 +3114,7 @@
     "fecha_evento_gap": "2026-12-04T21:17:36.881789+00:00"
   },
   "VST": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "recien_cruzo",
     "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
     "dias_verdes_consecutivos": 1,
@@ -3125,7 +3125,7 @@
     "fecha_evento_gap": "2026-10-09T01:11:46.477291+00:00"
   },
   "VZ": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": "confirmado",
     "fecha_evento": "2026-11-19T02:31:01.719658+00:00",
     "dias_verdes_consecutivos": 2,
@@ -3136,7 +3136,7 @@
     "fecha_evento_gap": "2026-09-20T18:08:05.982142+00:00"
   },
   "AGRO": {
-    "ultima_fecha": "2026-12-18",
+    "ultima_fecha": "2026-12-19",
     "estado": null,
     "fecha_evento": "2026-10-15T13:31:21.599930+00:00",
     "dias_verdes_consecutivos": 2,

@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-18T21:33:37.077526+00:00",
+  "generado_utc": "2026-12-19T00:25:12.089449+00:00",
   "proxima_corrida_estimada_utc": "2026-12-21T14:00:00+00:00",
   "tickers_ok": 265,
   "tickers_fallidos": [
@@ -38,7 +38,7 @@
       "SMA200": 118.43,
       "Dist_SMA200_%": 103.3,
       "RSI": 48.5,
-      "Vol_rel": 2.01,
+      "Vol_rel": 2.04,
       "VCP_valido": false,
       "RS_Score": 100.0,
       "Radar_Score": 62.8
@@ -57,10 +57,10 @@
       "SMA200": 50.16,
       "Dist_SMA200_%": 43.23,
       "RSI": 81.2,
-      "Vol_rel": 0.91,
+      "Vol_rel": 0.92,
       "VCP_valido": false,
       "RS_Score": 99.6,
-      "Radar_Score": 54.3
+      "Radar_Score": 54.4
     },
     {
       "Ticker": "BB",
@@ -76,7 +76,7 @@
       "SMA200": 7.89,
       "Dist_SMA200_%": 61.17,
       "RSI": 78.9,
-      "Vol_rel": 4.04,
+      "Vol_rel": 4.05,
       "VCP_valido": false,
       "RS_Score": 99.2,
       "Radar_Score": 65.8
@@ -95,7 +95,7 @@
       "SMA200": 307.11,
       "Dist_SMA200_%": 58.72,
       "RSI": 70.6,
-      "Vol_rel": 1.63,
+      "Vol_rel": 1.69,
       "VCP_valido": false,
       "RS_Score": 98.9,
       "Radar_Score": 65.9
@@ -114,7 +114,7 @@
       "SMA200": 157.86,
       "Dist_SMA200_%": 29.4,
       "RSI": 74.4,
-      "Vol_rel": 1.94,
+      "Vol_rel": 1.98,
       "VCP_valido": true,
       "RS_Score": 98.5,
       "Radar_Score": 95.0
@@ -133,7 +133,7 @@
       "SMA200": 59.85,
       "Dist_SMA200_%": 34.73,
       "RSI": 54.4,
-      "Vol_rel": 1.91,
+      "Vol_rel": 1.94,
       "VCP_valido": true,
       "RS_Score": 98.1,
       "Radar_Score": 92.7
@@ -152,7 +152,7 @@
       "SMA200": 215.74,
       "Dist_SMA200_%": 38.47,
       "RSI": 69.7,
-      "Vol_rel": 2.24,
+      "Vol_rel": 2.25,
       "VCP_valido": true,
       "RS_Score": 97.7,
       "Radar_Score": 94.5
@@ -171,7 +171,7 @@
       "SMA200": 189.59,
       "Dist_SMA200_%": 17.17,
       "RSI": 41.8,
-      "Vol_rel": 3.61,
+      "Vol_rel": 3.67,
       "VCP_valido": false,
       "RS_Score": 97.4,
       "Radar_Score": 54.8
@@ -190,7 +190,7 @@
       "SMA200": 133.29,
       "Dist_SMA200_%": 24.33,
       "RSI": 77.0,
-      "Vol_rel": 1.74,
+      "Vol_rel": 1.75,
       "VCP_valido": false,
       "RS_Score": 97.0,
       "Radar_Score": 62.9
@@ -209,7 +209,7 @@
       "SMA200": 454.62,
       "Dist_SMA200_%": 22.82,
       "RSI": 58.0,
-      "Vol_rel": 1.67,
+      "Vol_rel": 1.86,
       "VCP_valido": true,
       "RS_Score": 96.6,
       "Radar_Score": 94.8
@@ -247,7 +247,7 @@
       "SMA200": 26.59,
       "Dist_SMA200_%": 17.54,
       "RSI": 63.6,
-      "Vol_rel": 3.91,
+      "Vol_rel": 3.93,
       "VCP_valido": false,
       "RS_Score": 95.8,
       "Radar_Score": 63.0
@@ -266,7 +266,7 @@
       "SMA200": 573.98,
       "Dist_SMA200_%": 24.12,
       "RSI": 57.5,
-      "Vol_rel": 1.5,
+      "Vol_rel": 1.53,
       "VCP_valido": false,
       "RS_Score": 95.5,
       "Radar_Score": 64.5
@@ -285,7 +285,7 @@
       "SMA200": 250.63,
       "Dist_SMA200_%": 24.09,
       "RSI": 47.5,
-      "Vol_rel": 2.44,
+      "Vol_rel": 2.46,
       "VCP_valido": false,
       "RS_Score": 95.1,
       "Radar_Score": 63.9
@@ -304,7 +304,7 @@
       "SMA200": 105.2,
       "Dist_SMA200_%": 22.74,
       "RSI": 54.4,
-      "Vol_rel": 1.67,
+      "Vol_rel": 1.69,
       "VCP_valido": false,
       "RS_Score": 94.7,
       "Radar_Score": 63.9
@@ -342,7 +342,7 @@
       "SMA200": 189.26,
       "Dist_SMA200_%": 34.81,
       "RSI": 57.3,
-      "Vol_rel": 1.74,
+      "Vol_rel": 1.77,
       "VCP_valido": true,
       "RS_Score": 94.0,
       "Radar_Score": 91.6
@@ -361,7 +361,7 @@
       "SMA200": 349.92,
       "Dist_SMA200_%": 16.93,
       "RSI": 62.8,
-      "Vol_rel": 2.35,
+      "Vol_rel": 2.45,
       "VCP_valido": false,
       "RS_Score": 93.6,
       "Radar_Score": 58.4
@@ -380,10 +380,10 @@
       "SMA200": 358.32,
       "Dist_SMA200_%": 19.51,
       "RSI": 49.5,
-      "Vol_rel": 1.89,
-      "VCP_valido": true,
+      "Vol_rel": 1.97,
+      "VCP_valido": false,
       "RS_Score": 93.2,
-      "Radar_Score": 93.3
+      "Radar_Score": 63.3
     },
     {
       "Ticker": "IBM",
@@ -399,7 +399,7 @@
       "SMA200": 242.78,
       "Dist_SMA200_%": 13.92,
       "RSI": 68.3,
-      "Vol_rel": 2.4,
+      "Vol_rel": 2.43,
       "VCP_valido": false,
       "RS_Score": 92.8,
       "Radar_Score": 59.2
@@ -418,7 +418,7 @@
       "SMA200": 284.84,
       "Dist_SMA200_%": 16.09,
       "RSI": 54.7,
-      "Vol_rel": 2.07,
+      "Vol_rel": 2.21,
       "VCP_valido": true,
       "RS_Score": 92.5,
       "Radar_Score": 93.3
@@ -437,7 +437,7 @@
       "SMA200": 155.63,
       "Dist_SMA200_%": 18.47,
       "RSI": 57.0,
-      "Vol_rel": 2.13,
+      "Vol_rel": 2.14,
       "VCP_valido": false,
       "RS_Score": 92.1,
       "Radar_Score": 62.8
@@ -475,10 +475,10 @@
       "SMA200": 518.75,
       "Dist_SMA200_%": 15.43,
       "RSI": 40.0,
-      "Vol_rel": 1.49,
+      "Vol_rel": 1.55,
       "VCP_valido": false,
       "RS_Score": 91.3,
-      "Radar_Score": 61.0
+      "Radar_Score": 61.1
     },
     {
       "Ticker": "GLOB",
@@ -494,10 +494,10 @@
       "SMA200": 40.15,
       "Dist_SMA200_%": -0.41,
       "RSI": 21.7,
-      "Vol_rel": 0.68,
+      "Vol_rel": 0.69,
       "VCP_valido": false,
       "RS_Score": 90.9,
-      "Radar_Score": 37.8
+      "Radar_Score": 37.9
     },
     {
       "Ticker": "META",
@@ -513,10 +513,10 @@
       "SMA200": 627.06,
       "Dist_SMA200_%": 13.62,
       "RSI": 69.4,
-      "Vol_rel": 1.22,
+      "Vol_rel": 1.24,
       "VCP_valido": false,
       "RS_Score": 90.6,
-      "Radar_Score": 57.9
+      "Radar_Score": 58.1
     },
     {
       "Ticker": "HDB",
@@ -551,10 +551,10 @@
       "SMA200": 58.05,
       "Dist_SMA200_%": 16.65,
       "RSI": 63.5,
-      "Vol_rel": 1.03,
+      "Vol_rel": 1.08,
       "VCP_valido": false,
       "RS_Score": 89.8,
-      "Radar_Score": 51.7
+      "Radar_Score": 52.2
     },
     {
       "Ticker": "PSX",
@@ -570,7 +570,7 @@
       "SMA200": 213.65,
       "Dist_SMA200_%": 15.36,
       "RSI": 50.5,
-      "Vol_rel": 1.63,
+      "Vol_rel": 1.73,
       "VCP_valido": true,
       "RS_Score": 89.4,
       "Radar_Score": 80.0
@@ -589,7 +589,7 @@
       "SMA200": 557.17,
       "Dist_SMA200_%": 7.9,
       "RSI": 47.5,
-      "Vol_rel": 1.87,
+      "Vol_rel": 1.89,
       "VCP_valido": true,
       "RS_Score": 89.1,
       "Radar_Score": 86.1
@@ -608,7 +608,7 @@
       "SMA200": 419.16,
       "Dist_SMA200_%": 10.06,
       "RSI": 49.6,
-      "Vol_rel": 2.07,
+      "Vol_rel": 2.18,
       "VCP_valido": false,
       "RS_Score": 88.7,
       "Radar_Score": 59.6
@@ -627,7 +627,7 @@
       "SMA200": 150.02,
       "Dist_SMA200_%": 16.17,
       "RSI": 54.3,
-      "Vol_rel": 2.62,
+      "Vol_rel": 2.67,
       "VCP_valido": false,
       "RS_Score": 88.3,
       "Radar_Score": 62.2
@@ -665,7 +665,7 @@
       "SMA200": 230.4,
       "Dist_SMA200_%": 16.41,
       "RSI": 32.3,
-      "Vol_rel": 1.76,
+      "Vol_rel": 1.8,
       "VCP_valido": true,
       "RS_Score": 87.5,
       "Radar_Score": 90.7
@@ -684,7 +684,7 @@
       "SMA200": 51.43,
       "Dist_SMA200_%": 7.66,
       "RSI": 34.5,
-      "Vol_rel": 1.95,
+      "Vol_rel": 2.06,
       "VCP_valido": false,
       "RS_Score": 87.2,
       "Radar_Score": 55.1
@@ -703,10 +703,10 @@
       "SMA200": 5.33,
       "Dist_SMA200_%": 4.35,
       "RSI": 55.3,
-      "Vol_rel": 0.78,
+      "Vol_rel": 0.8,
       "VCP_valido": true,
       "RS_Score": 86.8,
-      "Radar_Score": 71.3
+      "Radar_Score": 71.5
     },
     {
       "Ticker": "HMC",
@@ -722,7 +722,7 @@
       "SMA200": 29.47,
       "Dist_SMA200_%": 13.57,
       "RSI": 46.5,
-      "Vol_rel": 1.53,
+      "Vol_rel": 1.54,
       "VCP_valido": true,
       "RS_Score": 86.4,
       "Radar_Score": 85.8
@@ -760,10 +760,10 @@
       "SMA200": 25.79,
       "Dist_SMA200_%": 15.76,
       "RSI": 47.0,
-      "Vol_rel": 1.22,
+      "Vol_rel": 1.25,
       "VCP_valido": true,
       "RS_Score": 85.7,
-      "Radar_Score": 84.2
+      "Radar_Score": 84.5
     },
     {
       "Ticker": "WELL",
@@ -779,7 +779,7 @@
       "SMA200": 225.67,
       "Dist_SMA200_%": 12.32,
       "RSI": 63.9,
-      "Vol_rel": 2.74,
+      "Vol_rel": 2.88,
       "VCP_valido": false,
       "RS_Score": 85.3,
       "Radar_Score": 61.7
@@ -798,7 +798,7 @@
       "SMA200": 46.08,
       "Dist_SMA200_%": 8.75,
       "RSI": 67.4,
-      "Vol_rel": 3.01,
+      "Vol_rel": 3.07,
       "VCP_valido": false,
       "RS_Score": 84.9,
       "Radar_Score": 61.4
@@ -817,7 +817,7 @@
       "SMA200": 509.64,
       "Dist_SMA200_%": 13.05,
       "RSI": 51.6,
-      "Vol_rel": 4.35,
+      "Vol_rel": 4.42,
       "VCP_valido": true,
       "RS_Score": 84.5,
       "Radar_Score": 90.7
@@ -836,7 +836,7 @@
       "SMA200": 246.18,
       "Dist_SMA200_%": 15.84,
       "RSI": 41.1,
-      "Vol_rel": 1.7,
+      "Vol_rel": 1.73,
       "VCP_valido": false,
       "RS_Score": 84.2,
       "Radar_Score": 56.1
@@ -855,10 +855,10 @@
       "SMA200": 20.56,
       "Dist_SMA200_%": -3.85,
       "RSI": 47.3,
-      "Vol_rel": 0.97,
+      "Vol_rel": 1.08,
       "VCP_valido": true,
       "RS_Score": 83.8,
-      "Radar_Score": 69.2
+      "Radar_Score": 70.3
     },
     {
       "Ticker": "TGT",
@@ -874,7 +874,7 @@
       "SMA200": 141.56,
       "Dist_SMA200_%": 17.85,
       "RSI": 44.3,
-      "Vol_rel": 1.8,
+      "Vol_rel": 1.97,
       "VCP_valido": false,
       "RS_Score": 83.4,
       "Radar_Score": 59.1
@@ -893,7 +893,7 @@
       "SMA200": 236.13,
       "Dist_SMA200_%": 12.93,
       "RSI": 53.9,
-      "Vol_rel": 2.1,
+      "Vol_rel": 2.25,
       "VCP_valido": false,
       "RS_Score": 83.0,
       "Radar_Score": 56.1
@@ -912,10 +912,10 @@
       "SMA200": 163.67,
       "Dist_SMA200_%": 13.29,
       "RSI": 42.9,
-      "Vol_rel": 1.49,
+      "Vol_rel": 1.52,
       "VCP_valido": false,
       "RS_Score": 82.6,
-      "Radar_Score": 55.9
+      "Radar_Score": 56.0
     },
     {
       "Ticker": "SONY",
@@ -950,10 +950,10 @@
       "SMA200": 256.14,
       "Dist_SMA200_%": 15.12,
       "RSI": 51.5,
-      "Vol_rel": 0.82,
+      "Vol_rel": 0.83,
       "VCP_valido": true,
       "RS_Score": 81.9,
-      "Radar_Score": 73.6
+      "Radar_Score": 73.7
     },
     {
       "Ticker": "COST",
@@ -969,7 +969,7 @@
       "SMA200": 959.53,
       "Dist_SMA200_%": 8.49,
       "RSI": 37.4,
-      "Vol_rel": 1.93,
+      "Vol_rel": 1.94,
       "VCP_valido": false,
       "RS_Score": 81.5,
       "Radar_Score": 58.8
@@ -988,7 +988,7 @@
       "SMA200": 1149.05,
       "Dist_SMA200_%": 14.44,
       "RSI": 32.9,
-      "Vol_rel": 1.73,
+      "Vol_rel": 1.76,
       "VCP_valido": false,
       "RS_Score": 81.1,
       "Radar_Score": 53.9
@@ -1026,7 +1026,7 @@
       "SMA200": 367.51,
       "Dist_SMA200_%": 6.4,
       "RSI": 73.4,
-      "Vol_rel": 2.59,
+      "Vol_rel": 2.61,
       "VCP_valido": false,
       "RS_Score": 80.4,
       "Radar_Score": 54.2
@@ -1045,10 +1045,10 @@
       "SMA200": 15.71,
       "Dist_SMA200_%": -15.89,
       "RSI": 71.1,
-      "Vol_rel": 1.49,
+      "Vol_rel": 1.51,
       "VCP_valido": false,
       "RS_Score": 80.0,
-      "Radar_Score": 46.4
+      "Radar_Score": 46.5
     },
     {
       "Ticker": "INFY",
@@ -1083,10 +1083,10 @@
       "SMA200": 87.74,
       "Dist_SMA200_%": -0.26,
       "RSI": 48.7,
-      "Vol_rel": 1.11,
+      "Vol_rel": 1.13,
       "VCP_valido": false,
       "RS_Score": 79.2,
-      "Radar_Score": 42.8
+      "Radar_Score": 43.0
     },
     {
       "Ticker": "MCD",
@@ -1102,7 +1102,7 @@
       "SMA200": 272.04,
       "Dist_SMA200_%": 3.88,
       "RSI": 58.2,
-      "Vol_rel": 1.79,
+      "Vol_rel": 1.81,
       "VCP_valido": true,
       "RS_Score": 78.9,
       "Radar_Score": 85.0
@@ -1121,7 +1121,7 @@
       "SMA200": 276.67,
       "Dist_SMA200_%": 9.16,
       "RSI": 41.6,
-      "Vol_rel": 1.71,
+      "Vol_rel": 1.79,
       "VCP_valido": true,
       "RS_Score": 78.5,
       "Radar_Score": 84.8
@@ -1159,7 +1159,7 @@
       "SMA200": 69.69,
       "Dist_SMA200_%": 9.61,
       "RSI": 49.9,
-      "Vol_rel": 2.12,
+      "Vol_rel": 2.17,
       "VCP_valido": false,
       "RS_Score": 77.7,
       "Radar_Score": 58.4
@@ -1197,7 +1197,7 @@
       "SMA200": 193.89,
       "Dist_SMA200_%": 4.03,
       "RSI": 54.5,
-      "Vol_rel": 1.66,
+      "Vol_rel": 1.97,
       "VCP_valido": false,
       "RS_Score": 77.0,
       "Radar_Score": 52.2
@@ -1216,7 +1216,7 @@
       "SMA200": 99.82,
       "Dist_SMA200_%": 5.12,
       "RSI": 47.0,
-      "Vol_rel": 2.32,
+      "Vol_rel": 2.34,
       "VCP_valido": true,
       "RS_Score": 76.6,
       "Radar_Score": 80.2
@@ -1235,7 +1235,7 @@
       "SMA200": 84.46,
       "Dist_SMA200_%": 10.56,
       "RSI": 39.1,
-      "Vol_rel": 1.88,
+      "Vol_rel": 1.91,
       "VCP_valido": false,
       "RS_Score": 76.2,
       "Radar_Score": 53.5
@@ -1254,7 +1254,7 @@
       "SMA200": 249.71,
       "Dist_SMA200_%": 5.88,
       "RSI": 56.0,
-      "Vol_rel": 1.76,
+      "Vol_rel": 1.97,
       "VCP_valido": true,
       "RS_Score": 75.8,
       "Radar_Score": 86.7
@@ -1273,10 +1273,10 @@
       "SMA200": 90.25,
       "Dist_SMA200_%": 3.74,
       "RSI": 44.8,
-      "Vol_rel": 1.15,
+      "Vol_rel": 1.16,
       "VCP_valido": false,
       "RS_Score": 75.5,
-      "Radar_Score": 43.5
+      "Radar_Score": 43.6
     },
     {
       "Ticker": "TEAM",
@@ -1292,7 +1292,7 @@
       "SMA200": 125.65,
       "Dist_SMA200_%": 1.63,
       "RSI": 32.2,
-      "Vol_rel": 1.75,
+      "Vol_rel": 1.86,
       "VCP_valido": false,
       "RS_Score": 75.1,
       "Radar_Score": 45.0
@@ -1311,7 +1311,7 @@
       "SMA200": 124.83,
       "Dist_SMA200_%": 3.99,
       "RSI": 34.6,
-      "Vol_rel": 2.39,
+      "Vol_rel": 2.43,
       "VCP_valido": false,
       "RS_Score": 74.7,
       "Radar_Score": 46.1
@@ -1330,7 +1330,7 @@
       "SMA200": 270.39,
       "Dist_SMA200_%": 10.91,
       "RSI": 55.5,
-      "Vol_rel": 2.8,
+      "Vol_rel": 3.1,
       "VCP_valido": false,
       "RS_Score": 74.3,
       "Radar_Score": 55.6
@@ -1349,7 +1349,7 @@
       "SMA200": 272.43,
       "Dist_SMA200_%": 0.46,
       "RSI": 65.0,
-      "Vol_rel": 2.15,
+      "Vol_rel": 2.17,
       "VCP_valido": false,
       "RS_Score": 74.0,
       "Radar_Score": 46.4
@@ -1368,7 +1368,7 @@
       "SMA200": 100.7,
       "Dist_SMA200_%": 4.15,
       "RSI": 37.7,
-      "Vol_rel": 1.93,
+      "Vol_rel": 1.99,
       "VCP_valido": false,
       "RS_Score": 73.6,
       "Radar_Score": 56.8
@@ -1387,7 +1387,7 @@
       "SMA200": 80.8,
       "Dist_SMA200_%": 5.32,
       "RSI": 52.1,
-      "Vol_rel": 7.28,
+      "Vol_rel": 7.34,
       "VCP_valido": false,
       "RS_Score": 73.2,
       "Radar_Score": 55.6
@@ -1425,7 +1425,7 @@
       "SMA200": 262.17,
       "Dist_SMA200_%": 4.72,
       "RSI": 35.1,
-      "Vol_rel": 4.33,
+      "Vol_rel": 4.37,
       "VCP_valido": false,
       "RS_Score": 72.5,
       "Radar_Score": 50.4
@@ -1444,7 +1444,7 @@
       "SMA200": 25.8,
       "Dist_SMA200_%": 13.25,
       "RSI": 29.6,
-      "Vol_rel": 1.68,
+      "Vol_rel": 1.75,
       "VCP_valido": false,
       "RS_Score": 72.1,
       "Radar_Score": 48.8
@@ -1463,7 +1463,7 @@
       "SMA200": 490.38,
       "Dist_SMA200_%": 7.05,
       "RSI": 53.4,
-      "Vol_rel": 1.95,
+      "Vol_rel": 2.23,
       "VCP_valido": true,
       "RS_Score": 71.7,
       "Radar_Score": 81.7
@@ -1482,10 +1482,10 @@
       "SMA200": 379.07,
       "Dist_SMA200_%": 3.76,
       "RSI": 42.6,
-      "Vol_rel": 1.44,
+      "Vol_rel": 1.52,
       "VCP_valido": false,
       "RS_Score": 71.3,
-      "Radar_Score": 50.5
+      "Radar_Score": 51.1
     },
     {
       "Ticker": "UL",
@@ -1520,7 +1520,7 @@
       "SMA200": 89.93,
       "Dist_SMA200_%": 5.86,
       "RSI": 34.3,
-      "Vol_rel": 2.2,
+      "Vol_rel": 2.21,
       "VCP_valido": true,
       "RS_Score": 70.6,
       "Radar_Score": 81.8
@@ -1539,7 +1539,7 @@
       "SMA200": 324.3,
       "Dist_SMA200_%": 2.43,
       "RSI": 25.2,
-      "Vol_rel": 1.72,
+      "Vol_rel": 1.74,
       "VCP_valido": false,
       "RS_Score": 70.2,
       "Radar_Score": 49.4
@@ -1558,10 +1558,10 @@
       "SMA200": 156.93,
       "Dist_SMA200_%": -13.01,
       "RSI": 43.6,
-      "Vol_rel": 1.28,
+      "Vol_rel": 1.29,
       "VCP_valido": true,
       "RS_Score": 69.8,
-      "Radar_Score": 71.2
+      "Radar_Score": 71.3
     },
     {
       "Ticker": "T",
@@ -1577,7 +1577,7 @@
       "SMA200": 23.88,
       "Dist_SMA200_%": -1.1,
       "RSI": 57.9,
-      "Vol_rel": 1.79,
+      "Vol_rel": 1.91,
       "VCP_valido": false,
       "RS_Score": 69.4,
       "Radar_Score": 48.0
@@ -1596,7 +1596,7 @@
       "SMA200": 195.89,
       "Dist_SMA200_%": 2.39,
       "RSI": 34.9,
-      "Vol_rel": 2.33,
+      "Vol_rel": 2.36,
       "VCP_valido": false,
       "RS_Score": 69.1,
       "Radar_Score": 44.8
@@ -1615,7 +1615,7 @@
       "SMA200": 225.99,
       "Dist_SMA200_%": 0.67,
       "RSI": 49.4,
-      "Vol_rel": 2.41,
+      "Vol_rel": 2.43,
       "VCP_valido": true,
       "RS_Score": 68.7,
       "Radar_Score": 79.3
@@ -1634,7 +1634,7 @@
       "SMA200": 87.02,
       "Dist_SMA200_%": 7.12,
       "RSI": 45.2,
-      "Vol_rel": 2.14,
+      "Vol_rel": 2.27,
       "VCP_valido": false,
       "RS_Score": 68.3,
       "Radar_Score": 49.3
@@ -1653,7 +1653,7 @@
       "SMA200": 420.12,
       "Dist_SMA200_%": -0.63,
       "RSI": 43.9,
-      "Vol_rel": 2.66,
+      "Vol_rel": 2.69,
       "VCP_valido": false,
       "RS_Score": 67.9,
       "Radar_Score": 39.3
@@ -1672,7 +1672,7 @@
       "SMA200": 330.25,
       "Dist_SMA200_%": 3.19,
       "RSI": 36.0,
-      "Vol_rel": 1.63,
+      "Vol_rel": 1.65,
       "VCP_valido": false,
       "RS_Score": 67.5,
       "Radar_Score": 46.4
@@ -1691,7 +1691,7 @@
       "SMA200": 310.26,
       "Dist_SMA200_%": 8.86,
       "RSI": 35.2,
-      "Vol_rel": 2.67,
+      "Vol_rel": 2.94,
       "VCP_valido": false,
       "RS_Score": 67.2,
       "Radar_Score": 50.7
@@ -1710,7 +1710,7 @@
       "SMA200": 129.46,
       "Dist_SMA200_%": 5.07,
       "RSI": 37.5,
-      "Vol_rel": 1.54,
+      "Vol_rel": 1.58,
       "VCP_valido": false,
       "RS_Score": 66.8,
       "Radar_Score": 48.5
@@ -1729,7 +1729,7 @@
       "SMA200": 275.67,
       "Dist_SMA200_%": 2.27,
       "RSI": 32.3,
-      "Vol_rel": 1.69,
+      "Vol_rel": 1.73,
       "VCP_valido": false,
       "RS_Score": 66.4,
       "Radar_Score": 45.9
@@ -1748,10 +1748,10 @@
       "SMA200": 172.56,
       "Dist_SMA200_%": -2.87,
       "RSI": 36.4,
-      "Vol_rel": 1.34,
+      "Vol_rel": 1.36,
       "VCP_valido": false,
       "RS_Score": 66.0,
-      "Radar_Score": 38.5
+      "Radar_Score": 38.7
     },
     {
       "Ticker": "PEP",
@@ -1767,7 +1767,7 @@
       "SMA200": 139.77,
       "Dist_SMA200_%": -0.29,
       "RSI": 46.4,
-      "Vol_rel": 2.77,
+      "Vol_rel": 2.82,
       "VCP_valido": true,
       "RS_Score": 65.7,
       "Radar_Score": 77.2
@@ -1786,7 +1786,7 @@
       "SMA200": 118.39,
       "Dist_SMA200_%": 2.86,
       "RSI": 23.9,
-      "Vol_rel": 2.57,
+      "Vol_rel": 2.61,
       "VCP_valido": true,
       "RS_Score": 65.3,
       "Radar_Score": 79.1
@@ -1805,7 +1805,7 @@
       "SMA200": 246.41,
       "Dist_SMA200_%": -2.45,
       "RSI": 67.2,
-      "Vol_rel": 1.7,
+      "Vol_rel": 1.71,
       "VCP_valido": true,
       "RS_Score": 64.9,
       "Radar_Score": 72.3
@@ -1862,7 +1862,7 @@
       "SMA200": 59.89,
       "Dist_SMA200_%": 0.27,
       "RSI": 41.0,
-      "Vol_rel": 1.52,
+      "Vol_rel": 1.58,
       "VCP_valido": true,
       "RS_Score": 63.8,
       "Radar_Score": 73.2
@@ -1881,7 +1881,7 @@
       "SMA200": 92.44,
       "Dist_SMA200_%": -4.81,
       "RSI": 50.5,
-      "Vol_rel": 1.98,
+      "Vol_rel": 2.03,
       "VCP_valido": false,
       "RS_Score": 63.4,
       "Radar_Score": 40.7
@@ -1900,7 +1900,7 @@
       "SMA200": 169.21,
       "Dist_SMA200_%": 2.52,
       "RSI": 21.8,
-      "Vol_rel": 2.15,
+      "Vol_rel": 2.2,
       "VCP_valido": false,
       "RS_Score": 63.0,
       "Radar_Score": 44.3
@@ -1919,7 +1919,7 @@
       "SMA200": 155.86,
       "Dist_SMA200_%": -1.0,
       "RSI": 38.0,
-      "Vol_rel": 2.35,
+      "Vol_rel": 2.4,
       "VCP_valido": false,
       "RS_Score": 62.6,
       "Radar_Score": 38.1
@@ -1938,7 +1938,7 @@
       "SMA200": 101.13,
       "Dist_SMA200_%": 1.68,
       "RSI": 36.5,
-      "Vol_rel": 7.86,
+      "Vol_rel": 7.91,
       "VCP_valido": false,
       "RS_Score": 62.3,
       "Radar_Score": 48.5
@@ -1957,7 +1957,7 @@
       "SMA200": 141.99,
       "Dist_SMA200_%": 0.29,
       "RSI": 53.4,
-      "Vol_rel": 1.72,
+      "Vol_rel": 1.75,
       "VCP_valido": true,
       "RS_Score": 61.9,
       "Radar_Score": 73.9
@@ -1976,7 +1976,7 @@
       "SMA200": 60.91,
       "Dist_SMA200_%": 3.62,
       "RSI": 25.4,
-      "Vol_rel": 2.12,
+      "Vol_rel": 2.13,
       "VCP_valido": false,
       "RS_Score": 61.5,
       "Radar_Score": 48.7
@@ -1995,10 +1995,10 @@
       "SMA200": 80.72,
       "Dist_SMA200_%": -1.45,
       "RSI": 35.8,
-      "Vol_rel": 1.02,
+      "Vol_rel": 1.03,
       "VCP_valido": false,
       "RS_Score": 61.1,
-      "Radar_Score": 34.6
+      "Radar_Score": 34.7
     },
     {
       "Ticker": "O",
@@ -2014,7 +2014,7 @@
       "SMA200": 59.57,
       "Dist_SMA200_%": -2.4,
       "RSI": 39.2,
-      "Vol_rel": 1.58,
+      "Vol_rel": 1.77,
       "VCP_valido": true,
       "RS_Score": 60.8,
       "Radar_Score": 77.3
@@ -2052,10 +2052,10 @@
       "SMA200": 147.47,
       "Dist_SMA200_%": -5.16,
       "RSI": 64.0,
-      "Vol_rel": 1.39,
+      "Vol_rel": 1.49,
       "VCP_valido": false,
       "RS_Score": 60.0,
-      "Radar_Score": 38.3
+      "Radar_Score": 39.3
     },
     {
       "Ticker": "EQNR",
@@ -2090,10 +2090,10 @@
       "SMA200": 13.66,
       "Dist_SMA200_%": -6.58,
       "RSI": 47.4,
-      "Vol_rel": 0.67,
+      "Vol_rel": 0.68,
       "VCP_valido": false,
       "RS_Score": 59.2,
-      "Radar_Score": 28.2
+      "Radar_Score": 28.3
     },
     {
       "Ticker": "MOS",
@@ -2109,7 +2109,7 @@
       "SMA200": 22.24,
       "Dist_SMA200_%": -3.73,
       "RSI": 55.9,
-      "Vol_rel": 7.51,
+      "Vol_rel": 8.22,
       "VCP_valido": false,
       "RS_Score": 58.9,
       "Radar_Score": 36.5
@@ -2128,7 +2128,7 @@
       "SMA200": 109.91,
       "Dist_SMA200_%": -3.45,
       "RSI": 50.9,
-      "Vol_rel": 1.87,
+      "Vol_rel": 1.92,
       "VCP_valido": false,
       "RS_Score": 58.5,
       "Radar_Score": 35.5
@@ -2166,10 +2166,10 @@
       "SMA200": 10.73,
       "Dist_SMA200_%": -4.06,
       "RSI": 48.9,
-      "Vol_rel": 1.2,
+      "Vol_rel": 1.21,
       "VCP_valido": false,
       "RS_Score": 57.7,
-      "Radar_Score": 35.1
+      "Radar_Score": 35.2
     },
     {
       "Ticker": "MSFT",
@@ -2185,7 +2185,7 @@
       "SMA200": 447.95,
       "Dist_SMA200_%": 0.94,
       "RSI": 38.4,
-      "Vol_rel": 2.03,
+      "Vol_rel": 2.06,
       "VCP_valido": false,
       "RS_Score": 57.4,
       "Radar_Score": 43.5
@@ -2204,7 +2204,7 @@
       "SMA200": 497.46,
       "Dist_SMA200_%": -0.67,
       "RSI": 24.2,
-      "Vol_rel": 2.44,
+      "Vol_rel": 2.49,
       "VCP_valido": false,
       "RS_Score": 57.0,
       "Radar_Score": 39.1
@@ -2242,10 +2242,10 @@
       "SMA200": 85.28,
       "Dist_SMA200_%": -3.56,
       "RSI": 40.3,
-      "Vol_rel": 1.48,
+      "Vol_rel": 1.53,
       "VCP_valido": false,
       "RS_Score": 56.2,
-      "Radar_Score": 37.0
+      "Radar_Score": 37.2
     },
     {
       "Ticker": "ARKK",
@@ -2261,10 +2261,10 @@
       "SMA200": 78.01,
       "Dist_SMA200_%": -1.68,
       "RSI": 62.3,
-      "Vol_rel": 0.89,
+      "Vol_rel": 0.9,
       "VCP_valido": false,
       "RS_Score": 55.8,
-      "Radar_Score": 33.6
+      "Radar_Score": 33.7
     },
     {
       "Ticker": "AZN",
@@ -2299,7 +2299,7 @@
       "SMA200": 74.45,
       "Dist_SMA200_%": -0.8,
       "RSI": 39.9,
-      "Vol_rel": 1.55,
+      "Vol_rel": 1.64,
       "VCP_valido": false,
       "RS_Score": 55.1,
       "Radar_Score": 39.8
@@ -2318,7 +2318,7 @@
       "SMA200": 250.6,
       "Dist_SMA200_%": 1.4,
       "RSI": 26.1,
-      "Vol_rel": 1.78,
+      "Vol_rel": 1.83,
       "VCP_valido": false,
       "RS_Score": 54.7,
       "Radar_Score": 45.4
@@ -2337,7 +2337,7 @@
       "SMA200": 178.23,
       "Dist_SMA200_%": -7.44,
       "RSI": 44.3,
-      "Vol_rel": 2.55,
+      "Vol_rel": 2.62,
       "VCP_valido": false,
       "RS_Score": 54.3,
       "Radar_Score": 40.7
@@ -2375,10 +2375,10 @@
       "SMA200": 181.8,
       "Dist_SMA200_%": -0.47,
       "RSI": 47.2,
-      "Vol_rel": 1.14,
+      "Vol_rel": 1.3,
       "VCP_valido": false,
       "RS_Score": 53.6,
-      "Radar_Score": 36.4
+      "Radar_Score": 38.0
     },
     {
       "Ticker": "DE",
@@ -2394,10 +2394,10 @@
       "SMA200": 615.36,
       "Dist_SMA200_%": 1.2,
       "RSI": 37.5,
-      "Vol_rel": 1.2,
+      "Vol_rel": 1.22,
       "VCP_valido": false,
       "RS_Score": 53.2,
-      "Radar_Score": 37.7
+      "Radar_Score": 37.9
     },
     {
       "Ticker": "TJX",
@@ -2413,7 +2413,7 @@
       "SMA200": 147.44,
       "Dist_SMA200_%": -5.04,
       "RSI": 52.5,
-      "Vol_rel": 1.75,
+      "Vol_rel": 1.87,
       "VCP_valido": false,
       "RS_Score": 52.8,
       "Radar_Score": 42.9
@@ -2432,7 +2432,7 @@
       "SMA200": 134.2,
       "Dist_SMA200_%": -3.98,
       "RSI": 62.0,
-      "Vol_rel": 2.12,
+      "Vol_rel": 2.37,
       "VCP_valido": false,
       "RS_Score": 52.5,
       "Radar_Score": 44.0
@@ -2451,7 +2451,7 @@
       "SMA200": 26.46,
       "Dist_SMA200_%": -2.52,
       "RSI": 26.6,
-      "Vol_rel": 2.46,
+      "Vol_rel": 2.52,
       "VCP_valido": false,
       "RS_Score": 52.1,
       "Radar_Score": 39.4
@@ -2470,10 +2470,10 @@
       "SMA200": 179.74,
       "Dist_SMA200_%": -6.11,
       "RSI": 35.9,
-      "Vol_rel": 1.27,
+      "Vol_rel": 1.28,
       "VCP_valido": false,
       "RS_Score": 51.7,
-      "Radar_Score": 33.0
+      "Radar_Score": 33.1
     },
     {
       "Ticker": "QQQ",
@@ -2489,10 +2489,10 @@
       "SMA200": 686.35,
       "Dist_SMA200_%": -1.23,
       "RSI": 56.4,
-      "Vol_rel": 1.11,
+      "Vol_rel": 1.13,
       "VCP_valido": true,
       "RS_Score": 51.3,
-      "Radar_Score": 62.9
+      "Radar_Score": 63.1
     },
     {
       "Ticker": "AIG",
@@ -2508,7 +2508,7 @@
       "SMA200": 76.26,
       "Dist_SMA200_%": -2.33,
       "RSI": 26.0,
-      "Vol_rel": 1.94,
+      "Vol_rel": 1.99,
       "VCP_valido": false,
       "RS_Score": 50.9,
       "Radar_Score": 40.1
@@ -2527,7 +2527,7 @@
       "SMA200": 171.07,
       "Dist_SMA200_%": -10.44,
       "RSI": 54.6,
-      "Vol_rel": 2.19,
+      "Vol_rel": 2.21,
       "VCP_valido": false,
       "RS_Score": 50.6,
       "Radar_Score": 34.1
@@ -2546,7 +2546,7 @@
       "SMA200": 89.83,
       "Dist_SMA200_%": -4.0,
       "RSI": 25.2,
-      "Vol_rel": 2.06,
+      "Vol_rel": 2.26,
       "VCP_valido": false,
       "RS_Score": 50.2,
       "Radar_Score": 38.8
@@ -2565,10 +2565,10 @@
       "SMA200": 72.94,
       "Dist_SMA200_%": 1.58,
       "RSI": 41.7,
-      "Vol_rel": 1.32,
+      "Vol_rel": 1.39,
       "VCP_valido": false,
       "RS_Score": 49.8,
-      "Radar_Score": 38.0
+      "Radar_Score": 38.7
     },
     {
       "Ticker": "AEG",
@@ -2603,10 +2603,10 @@
       "SMA200": 50.64,
       "Dist_SMA200_%": -5.48,
       "RSI": 33.6,
-      "Vol_rel": 1.01,
+      "Vol_rel": 1.02,
       "VCP_valido": false,
       "RS_Score": 49.1,
-      "Radar_Score": 32.2
+      "Radar_Score": 32.4
     },
     {
       "Ticker": "PAM",
@@ -2660,10 +2660,10 @@
       "SMA200": 370.21,
       "Dist_SMA200_%": -6.19,
       "RSI": 45.3,
-      "Vol_rel": 1.14,
+      "Vol_rel": 1.2,
       "VCP_valido": false,
       "RS_Score": 47.9,
-      "Radar_Score": 33.0
+      "Radar_Score": 33.6
     },
     {
       "Ticker": "AMD",
@@ -2679,10 +2679,10 @@
       "SMA200": 452.35,
       "Dist_SMA200_%": 13.37,
       "RSI": 63.1,
-      "Vol_rel": 1.06,
+      "Vol_rel": 1.07,
       "VCP_valido": false,
       "RS_Score": 47.5,
-      "Radar_Score": 39.1
+      "Radar_Score": 39.2
     },
     {
       "Ticker": "BHP",
@@ -2698,10 +2698,10 @@
       "SMA200": 80.72,
       "Dist_SMA200_%": -8.3,
       "RSI": 52.7,
-      "Vol_rel": 1.13,
+      "Vol_rel": 1.15,
       "VCP_valido": false,
       "RS_Score": 47.2,
-      "Radar_Score": 27.7
+      "Radar_Score": 27.9
     },
     {
       "Ticker": "BX",
@@ -2717,7 +2717,7 @@
       "SMA200": 119.71,
       "Dist_SMA200_%": -5.05,
       "RSI": 35.6,
-      "Vol_rel": 3.44,
+      "Vol_rel": 3.5,
       "VCP_valido": false,
       "RS_Score": 46.8,
       "Radar_Score": 33.6
@@ -2736,10 +2736,10 @@
       "SMA200": 12.78,
       "Dist_SMA200_%": -7.22,
       "RSI": 43.7,
-      "Vol_rel": 1.19,
+      "Vol_rel": 1.23,
       "VCP_valido": false,
       "RS_Score": 46.4,
-      "Radar_Score": 29.6
+      "Radar_Score": 30.0
     },
     {
       "Ticker": "AXP",
@@ -2755,7 +2755,7 @@
       "SMA200": 319.52,
       "Dist_SMA200_%": -5.41,
       "RSI": 38.3,
-      "Vol_rel": 1.86,
+      "Vol_rel": 1.9,
       "VCP_valido": false,
       "RS_Score": 46.0,
       "Radar_Score": 35.7
@@ -2774,7 +2774,7 @@
       "SMA200": 81.68,
       "Dist_SMA200_%": -4.02,
       "RSI": 39.5,
-      "Vol_rel": 1.92,
+      "Vol_rel": 1.96,
       "VCP_valido": false,
       "RS_Score": 45.7,
       "Radar_Score": 33.1
@@ -2793,10 +2793,10 @@
       "SMA200": 83.33,
       "Dist_SMA200_%": -2.35,
       "RSI": 55.3,
-      "Vol_rel": 1.41,
+      "Vol_rel": 1.42,
       "VCP_valido": false,
       "RS_Score": 45.3,
-      "Radar_Score": 39.6
+      "Radar_Score": 39.7
     },
     {
       "Ticker": "ASR",
@@ -2831,10 +2831,10 @@
       "SMA200": 172.93,
       "Dist_SMA200_%": -2.69,
       "RSI": 56.3,
-      "Vol_rel": 0.76,
+      "Vol_rel": 0.95,
       "VCP_valido": false,
       "RS_Score": 44.5,
-      "Radar_Score": 25.4
+      "Radar_Score": 27.3
     },
     {
       "Ticker": "BMY",
@@ -2850,7 +2850,7 @@
       "SMA200": 59.57,
       "Dist_SMA200_%": -7.7,
       "RSI": 29.1,
-      "Vol_rel": 1.62,
+      "Vol_rel": 1.66,
       "VCP_valido": false,
       "RS_Score": 44.2,
       "Radar_Score": 35.9
@@ -2869,10 +2869,10 @@
       "SMA200": 107.93,
       "Dist_SMA200_%": -1.03,
       "RSI": 50.0,
-      "Vol_rel": 1.34,
+      "Vol_rel": 1.35,
       "VCP_valido": true,
       "RS_Score": 43.8,
-      "Radar_Score": 63.1
+      "Radar_Score": 63.2
     },
     {
       "Ticker": "TGS",
@@ -2907,7 +2907,7 @@
       "SMA200": 376.3,
       "Dist_SMA200_%": -2.43,
       "RSI": 55.1,
-      "Vol_rel": 1.81,
+      "Vol_rel": 1.84,
       "VCP_valido": true,
       "RS_Score": 43.0,
       "Radar_Score": 66.0
@@ -2983,7 +2983,7 @@
       "SMA200": 241.9,
       "Dist_SMA200_%": -15.22,
       "RSI": 30.9,
-      "Vol_rel": 1.72,
+      "Vol_rel": 1.77,
       "VCP_valido": false,
       "RS_Score": 41.5,
       "Radar_Score": 31.2
@@ -3002,7 +3002,7 @@
       "SMA200": 116.41,
       "Dist_SMA200_%": -10.99,
       "RSI": 40.9,
-      "Vol_rel": 2.01,
+      "Vol_rel": 2.04,
       "VCP_valido": false,
       "RS_Score": 41.1,
       "Radar_Score": 32.9
@@ -3021,7 +3021,7 @@
       "SMA200": 42.16,
       "Dist_SMA200_%": -8.7,
       "RSI": 33.3,
-      "Vol_rel": 1.88,
+      "Vol_rel": 1.89,
       "VCP_valido": false,
       "RS_Score": 40.8,
       "Radar_Score": 31.0
@@ -3040,10 +3040,10 @@
       "SMA200": 56.74,
       "Dist_SMA200_%": -11.63,
       "RSI": 28.9,
-      "Vol_rel": 1.43,
+      "Vol_rel": 1.47,
       "VCP_valido": false,
       "RS_Score": 40.4,
-      "Radar_Score": 28.7
+      "Radar_Score": 29.1
     },
     {
       "Ticker": "NFLX",
@@ -3059,7 +3059,7 @@
       "SMA200": 77.63,
       "Dist_SMA200_%": -20.74,
       "RSI": 49.8,
-      "Vol_rel": 1.98,
+      "Vol_rel": 2.03,
       "VCP_valido": false,
       "RS_Score": 40.0,
       "Radar_Score": 30.8
@@ -3116,10 +3116,10 @@
       "SMA200": 943.81,
       "Dist_SMA200_%": -13.37,
       "RSI": 55.5,
-      "Vol_rel": 1.03,
+      "Vol_rel": 1.06,
       "VCP_valido": true,
       "RS_Score": 38.9,
-      "Radar_Score": 55.7
+      "Radar_Score": 56.0
     },
     {
       "Ticker": "QCOM",
@@ -3135,7 +3135,7 @@
       "SMA200": 170.91,
       "Dist_SMA200_%": -1.21,
       "RSI": 49.3,
-      "Vol_rel": 1.86,
+      "Vol_rel": 1.88,
       "VCP_valido": true,
       "RS_Score": 38.5,
       "Radar_Score": 64.0
@@ -3154,10 +3154,10 @@
       "SMA200": 34.83,
       "Dist_SMA200_%": -14.78,
       "RSI": 27.5,
-      "Vol_rel": 0.69,
+      "Vol_rel": 0.7,
       "VCP_valido": true,
       "RS_Score": 38.1,
-      "Radar_Score": 48.5
+      "Radar_Score": 48.6
     },
     {
       "Ticker": "JPM",
@@ -3173,7 +3173,7 @@
       "SMA200": 323.81,
       "Dist_SMA200_%": -6.05,
       "RSI": 33.1,
-      "Vol_rel": 1.62,
+      "Vol_rel": 1.64,
       "VCP_valido": false,
       "RS_Score": 37.7,
       "Radar_Score": 30.9
@@ -3192,10 +3192,10 @@
       "SMA200": 8.76,
       "Dist_SMA200_%": -16.2,
       "RSI": 22.4,
-      "Vol_rel": 1.17,
+      "Vol_rel": 1.19,
       "VCP_valido": false,
       "RS_Score": 37.4,
-      "Radar_Score": 26.7
+      "Radar_Score": 26.9
     },
     {
       "Ticker": "AGRO",
@@ -3230,7 +3230,7 @@
       "SMA200": 50.65,
       "Dist_SMA200_%": -11.52,
       "RSI": 35.1,
-      "Vol_rel": 1.9,
+      "Vol_rel": 1.98,
       "VCP_valido": false,
       "RS_Score": 36.6,
       "Radar_Score": 27.8
@@ -3249,7 +3249,7 @@
       "SMA200": 802.27,
       "Dist_SMA200_%": 0.51,
       "RSI": 60.9,
-      "Vol_rel": 1.59,
+      "Vol_rel": 1.63,
       "VCP_valido": false,
       "RS_Score": 36.2,
       "Radar_Score": 37.1
@@ -3344,10 +3344,10 @@
       "SMA200": 76.2,
       "Dist_SMA200_%": -21.35,
       "RSI": 60.2,
-      "Vol_rel": 1.45,
+      "Vol_rel": 1.48,
       "VCP_valido": false,
       "RS_Score": 34.3,
-      "Radar_Score": 28.5
+      "Radar_Score": 28.8
     },
     {
       "Ticker": "BMA",
@@ -3382,7 +3382,7 @@
       "SMA200": 88.82,
       "Dist_SMA200_%": -11.05,
       "RSI": 40.7,
-      "Vol_rel": 2.02,
+      "Vol_rel": 2.13,
       "VCP_valido": false,
       "RS_Score": 33.6,
       "Radar_Score": 29.6
@@ -3401,10 +3401,10 @@
       "SMA200": 107.54,
       "Dist_SMA200_%": -6.01,
       "RSI": 34.7,
-      "Vol_rel": 1.46,
+      "Vol_rel": 1.47,
       "VCP_valido": false,
       "RS_Score": 33.2,
-      "Radar_Score": 32.0
+      "Radar_Score": 32.1
     },
     {
       "Ticker": "GOOGL",
@@ -3420,10 +3420,10 @@
       "SMA200": 333.74,
       "Dist_SMA200_%": -15.36,
       "RSI": 40.7,
-      "Vol_rel": 1.47,
+      "Vol_rel": 1.5,
       "VCP_valido": true,
       "RS_Score": 32.8,
-      "Radar_Score": 58.4
+      "Radar_Score": 58.7
     },
     {
       "Ticker": "URBN",
@@ -3439,7 +3439,7 @@
       "SMA200": 74.75,
       "Dist_SMA200_%": -6.69,
       "RSI": 39.6,
-      "Vol_rel": 1.8,
+      "Vol_rel": 1.9,
       "VCP_valido": false,
       "RS_Score": 32.5,
       "Radar_Score": 30.4
@@ -3458,7 +3458,7 @@
       "SMA200": 57.52,
       "Dist_SMA200_%": -8.91,
       "RSI": 20.7,
-      "Vol_rel": 2.11,
+      "Vol_rel": 2.37,
       "VCP_valido": false,
       "RS_Score": 32.1,
       "Radar_Score": 28.2
@@ -3477,10 +3477,10 @@
       "SMA200": 147.98,
       "Dist_SMA200_%": -18.6,
       "RSI": 60.6,
-      "Vol_rel": 1.04,
+      "Vol_rel": 1.1,
       "VCP_valido": false,
       "RS_Score": 31.7,
-      "Radar_Score": 27.4
+      "Radar_Score": 28.0
     },
     {
       "Ticker": "DELL",
@@ -3496,10 +3496,10 @@
       "SMA200": 366.89,
       "Dist_SMA200_%": -3.44,
       "RSI": 55.8,
-      "Vol_rel": 1.01,
+      "Vol_rel": 1.03,
       "VCP_valido": false,
       "RS_Score": 31.3,
-      "Radar_Score": 23.2
+      "Radar_Score": 23.4
     },
     {
       "Ticker": "BKR",
@@ -3515,7 +3515,7 @@
       "SMA200": 57.9,
       "Dist_SMA200_%": -18.48,
       "RSI": 47.5,
-      "Vol_rel": 2.36,
+      "Vol_rel": 2.37,
       "VCP_valido": false,
       "RS_Score": 30.9,
       "Radar_Score": 24.3
@@ -3534,7 +3534,7 @@
       "SMA200": 35.01,
       "Dist_SMA200_%": -16.02,
       "RSI": 35.4,
-      "Vol_rel": 1.56,
+      "Vol_rel": 1.58,
       "VCP_valido": false,
       "RS_Score": 30.6,
       "Radar_Score": 24.2
@@ -3553,10 +3553,10 @@
       "SMA200": 195.3,
       "Dist_SMA200_%": -10.29,
       "RSI": 68.3,
-      "Vol_rel": 1.16,
+      "Vol_rel": 1.21,
       "VCP_valido": true,
       "RS_Score": 30.2,
-      "Radar_Score": 54.4
+      "Radar_Score": 54.9
     },
     {
       "Ticker": "RIO",
@@ -3591,7 +3591,7 @@
       "SMA200": 425.65,
       "Dist_SMA200_%": -14.23,
       "RSI": 60.7,
-      "Vol_rel": 1.77,
+      "Vol_rel": 1.84,
       "VCP_valido": true,
       "RS_Score": 29.4,
       "Radar_Score": 61.3
@@ -3629,10 +3629,10 @@
       "SMA200": 94.26,
       "Dist_SMA200_%": -19.69,
       "RSI": 31.9,
-      "Vol_rel": 1.38,
+      "Vol_rel": 1.45,
       "VCP_valido": false,
       "RS_Score": 28.7,
-      "Radar_Score": 26.2
+      "Radar_Score": 26.9
     },
     {
       "Ticker": "TSM",
@@ -3648,10 +3648,10 @@
       "SMA200": 399.6,
       "Dist_SMA200_%": -11.15,
       "RSI": 46.9,
-      "Vol_rel": 0.78,
+      "Vol_rel": 0.79,
       "VCP_valido": false,
       "RS_Score": 28.3,
-      "Radar_Score": 21.1
+      "Radar_Score": 21.2
     },
     {
       "Ticker": "NXE",
@@ -3686,7 +3686,7 @@
       "SMA200": 225.04,
       "Dist_SMA200_%": -11.44,
       "RSI": 27.3,
-      "Vol_rel": 1.5,
+      "Vol_rel": 1.56,
       "VCP_valido": false,
       "RS_Score": 27.5,
       "Radar_Score": 29.8
@@ -3724,7 +3724,7 @@
       "SMA200": 10.3,
       "Dist_SMA200_%": -25.71,
       "RSI": 42.6,
-      "Vol_rel": 1.52,
+      "Vol_rel": 1.74,
       "VCP_valido": false,
       "RS_Score": 26.8,
       "Radar_Score": 26.8
@@ -3743,7 +3743,7 @@
       "SMA200": 53.59,
       "Dist_SMA200_%": -13.12,
       "RSI": 36.7,
-      "Vol_rel": 1.78,
+      "Vol_rel": 1.79,
       "VCP_valido": false,
       "RS_Score": 26.4,
       "Radar_Score": 23.8
@@ -3762,7 +3762,7 @@
       "SMA200": 935.87,
       "Dist_SMA200_%": -12.07,
       "RSI": 49.2,
-      "Vol_rel": 1.52,
+      "Vol_rel": 1.54,
       "VCP_valido": false,
       "RS_Score": 26.0,
       "Radar_Score": 23.5
@@ -3781,10 +3781,10 @@
       "SMA200": 71.4,
       "Dist_SMA200_%": -16.2,
       "RSI": 22.8,
-      "Vol_rel": 1.14,
+      "Vol_rel": 1.23,
       "VCP_valido": false,
       "RS_Score": 25.7,
-      "Radar_Score": 22.9
+      "Radar_Score": 23.8
     },
     {
       "Ticker": "DOW",
@@ -3838,7 +3838,7 @@
       "SMA200": 40.62,
       "Dist_SMA200_%": -21.83,
       "RSI": 28.0,
-      "Vol_rel": 2.72,
+      "Vol_rel": 2.74,
       "VCP_valido": false,
       "RS_Score": 24.5,
       "Radar_Score": 26.1
@@ -3857,10 +3857,10 @@
       "SMA200": 34.51,
       "Dist_SMA200_%": -15.54,
       "RSI": 29.7,
-      "Vol_rel": 1.14,
+      "Vol_rel": 1.16,
       "VCP_valido": false,
       "RS_Score": 24.2,
-      "Radar_Score": 18.7
+      "Radar_Score": 18.9
     },
     {
       "Ticker": "BBD",
@@ -3914,7 +3914,7 @@
       "SMA200": 125.76,
       "Dist_SMA200_%": -12.18,
       "RSI": 35.5,
-      "Vol_rel": 1.67,
+      "Vol_rel": 1.74,
       "VCP_valido": false,
       "RS_Score": 23.0,
       "Radar_Score": 24.1
@@ -3933,7 +3933,7 @@
       "SMA200": 192.34,
       "Dist_SMA200_%": -12.55,
       "RSI": 43.8,
-      "Vol_rel": 1.56,
+      "Vol_rel": 1.77,
       "VCP_valido": false,
       "RS_Score": 22.6,
       "Radar_Score": 23.3
@@ -3952,7 +3952,7 @@
       "SMA200": 180.97,
       "Dist_SMA200_%": -15.55,
       "RSI": 54.2,
-      "Vol_rel": 1.76,
+      "Vol_rel": 1.79,
       "VCP_valido": true,
       "RS_Score": 22.3,
       "Radar_Score": 59.2
@@ -3990,10 +3990,10 @@
       "SMA200": 114.2,
       "Dist_SMA200_%": -26.76,
       "RSI": 35.5,
-      "Vol_rel": 0.99,
+      "Vol_rel": 1.0,
       "VCP_valido": true,
       "RS_Score": 21.5,
-      "Radar_Score": 50.1
+      "Radar_Score": 50.2
     },
     {
       "Ticker": "BCS",
@@ -4047,7 +4047,7 @@
       "SMA200": 195.65,
       "Dist_SMA200_%": -19.42,
       "RSI": 14.2,
-      "Vol_rel": 1.68,
+      "Vol_rel": 1.71,
       "VCP_valido": false,
       "RS_Score": 20.4,
       "Radar_Score": 24.9
@@ -4085,10 +4085,10 @@
       "SMA200": 177.44,
       "Dist_SMA200_%": -19.93,
       "RSI": 45.7,
-      "Vol_rel": 1.33,
+      "Vol_rel": 1.35,
       "VCP_valido": false,
       "RS_Score": 19.6,
-      "Radar_Score": 19.2
+      "Radar_Score": 19.4
     },
     {
       "Ticker": "CDE",
@@ -4104,7 +4104,7 @@
       "SMA200": 17.13,
       "Dist_SMA200_%": -26.47,
       "RSI": 47.1,
-      "Vol_rel": 1.96,
+      "Vol_rel": 1.97,
       "VCP_valido": false,
       "RS_Score": 19.2,
       "Radar_Score": 20.8
@@ -4123,7 +4123,7 @@
       "SMA200": 45.21,
       "Dist_SMA200_%": -21.96,
       "RSI": 34.4,
-      "Vol_rel": 1.75,
+      "Vol_rel": 1.8,
       "VCP_valido": false,
       "RS_Score": 18.9,
       "Radar_Score": 24.4
@@ -4180,7 +4180,7 @@
       "SMA200": 83.88,
       "Dist_SMA200_%": -33.82,
       "RSI": 59.0,
-      "Vol_rel": 1.56,
+      "Vol_rel": 1.58,
       "VCP_valido": false,
       "RS_Score": 17.7,
       "Radar_Score": 27.8
@@ -4199,7 +4199,7 @@
       "SMA200": 204.69,
       "Dist_SMA200_%": -23.62,
       "RSI": 30.2,
-      "Vol_rel": 1.67,
+      "Vol_rel": 1.68,
       "VCP_valido": false,
       "RS_Score": 17.4,
       "Radar_Score": 20.2
@@ -4237,10 +4237,10 @@
       "SMA200": 16.63,
       "Dist_SMA200_%": -29.65,
       "RSI": 41.7,
-      "Vol_rel": 1.24,
+      "Vol_rel": 1.25,
       "VCP_valido": false,
       "RS_Score": 16.6,
-      "Radar_Score": 17.4
+      "Radar_Score": 17.5
     },
     {
       "Ticker": "ALAB",
@@ -4256,10 +4256,10 @@
       "SMA200": 265.43,
       "Dist_SMA200_%": -9.35,
       "RSI": 56.6,
-      "Vol_rel": 1.04,
+      "Vol_rel": 1.05,
       "VCP_valido": false,
       "RS_Score": 16.2,
-      "Radar_Score": 22.8
+      "Radar_Score": 22.9
     },
     {
       "Ticker": "SUPV",
@@ -4313,7 +4313,7 @@
       "SMA200": 200.98,
       "Dist_SMA200_%": -15.96,
       "RSI": 35.5,
-      "Vol_rel": 2.55,
+      "Vol_rel": 2.57,
       "VCP_valido": true,
       "RS_Score": 15.1,
       "Radar_Score": 53.3
@@ -4332,10 +4332,10 @@
       "SMA200": 43.03,
       "Dist_SMA200_%": -29.61,
       "RSI": 53.1,
-      "Vol_rel": 1.11,
+      "Vol_rel": 1.12,
       "VCP_valido": false,
       "RS_Score": 14.7,
-      "Radar_Score": 15.5
+      "Radar_Score": 15.6
     },
     {
       "Ticker": "RIOT",
@@ -4351,10 +4351,10 @@
       "SMA200": 19.63,
       "Dist_SMA200_%": -6.32,
       "RSI": 48.2,
-      "Vol_rel": 0.77,
+      "Vol_rel": 0.78,
       "VCP_valido": true,
       "RS_Score": 14.3,
-      "Radar_Score": 49.5
+      "Radar_Score": 49.6
     },
     {
       "Ticker": "HOOD",
@@ -4370,7 +4370,7 @@
       "SMA200": 90.16,
       "Dist_SMA200_%": -18.88,
       "RSI": 55.1,
-      "Vol_rel": 1.01,
+      "Vol_rel": 1.02,
       "VCP_valido": false,
       "RS_Score": 14.0,
       "Radar_Score": 18.1
@@ -4389,7 +4389,7 @@
       "SMA200": 783.43,
       "Dist_SMA200_%": -27.1,
       "RSI": 49.7,
-      "Vol_rel": 1.67,
+      "Vol_rel": 1.7,
       "VCP_valido": true,
       "RS_Score": 13.6,
       "Radar_Score": 49.1
@@ -4408,10 +4408,10 @@
       "SMA200": 152.82,
       "Dist_SMA200_%": -26.96,
       "RSI": 52.8,
-      "Vol_rel": 1.01,
+      "Vol_rel": 1.03,
       "VCP_valido": true,
       "RS_Score": 13.2,
-      "Radar_Score": 47.8
+      "Radar_Score": 48.0
     },
     {
       "Ticker": "UPST",
@@ -4427,10 +4427,10 @@
       "SMA200": 26.83,
       "Dist_SMA200_%": -33.02,
       "RSI": 54.5,
-      "Vol_rel": 1.3,
+      "Vol_rel": 1.32,
       "VCP_valido": false,
       "RS_Score": 12.8,
-      "Radar_Score": 20.6
+      "Radar_Score": 20.8
     },
     {
       "Ticker": "PATH",
@@ -4446,10 +4446,10 @@
       "SMA200": 12.25,
       "Dist_SMA200_%": -25.54,
       "RSI": 11.8,
-      "Vol_rel": 0.8,
+      "Vol_rel": 0.83,
       "VCP_valido": false,
       "RS_Score": 12.5,
-      "Radar_Score": 15.5
+      "Radar_Score": 15.8
     },
     {
       "Ticker": "HUT",
@@ -4465,10 +4465,10 @@
       "SMA200": 82.71,
       "Dist_SMA200_%": -22.73,
       "RSI": 58.0,
-      "Vol_rel": 1.02,
+      "Vol_rel": 1.03,
       "VCP_valido": true,
       "RS_Score": 12.1,
-      "Radar_Score": 51.3
+      "Radar_Score": 51.4
     },
     {
       "Ticker": "FSLR",
@@ -4484,10 +4484,10 @@
       "SMA200": 204.27,
       "Dist_SMA200_%": -26.81,
       "RSI": 51.6,
-      "Vol_rel": 1.35,
+      "Vol_rel": 1.38,
       "VCP_valido": true,
       "RS_Score": 11.7,
-      "Radar_Score": 47.0
+      "Radar_Score": 47.3
     },
     {
       "Ticker": "VALE",
@@ -4541,10 +4541,10 @@
       "SMA200": 198.41,
       "Dist_SMA200_%": -28.82,
       "RSI": 42.4,
-      "Vol_rel": 1.04,
+      "Vol_rel": 1.13,
       "VCP_valido": false,
       "RS_Score": 10.6,
-      "Radar_Score": 17.3
+      "Radar_Score": 18.2
     },
     {
       "Ticker": "BBAR",
@@ -4579,7 +4579,7 @@
       "SMA200": 111.16,
       "Dist_SMA200_%": -28.49,
       "RSI": 30.4,
-      "Vol_rel": 1.64,
+      "Vol_rel": 1.72,
       "VCP_valido": false,
       "RS_Score": 9.8,
       "Radar_Score": 21.7
@@ -4598,10 +4598,10 @@
       "SMA200": 238.49,
       "Dist_SMA200_%": -18.13,
       "RSI": 60.3,
-      "Vol_rel": 1.11,
+      "Vol_rel": 1.12,
       "VCP_valido": false,
       "RS_Score": 9.4,
-      "Radar_Score": 21.4
+      "Radar_Score": 21.5
     },
     {
       "Ticker": "TV",
@@ -4617,10 +4617,10 @@
       "SMA200": 2.61,
       "Dist_SMA200_%": -29.01,
       "RSI": 25.5,
-      "Vol_rel": 1.22,
+      "Vol_rel": 1.64,
       "VCP_valido": false,
       "RS_Score": 9.1,
-      "Radar_Score": 18.7
+      "Radar_Score": 21.5
     },
     {
       "Ticker": "NIO",
@@ -4636,10 +4636,10 @@
       "SMA200": 4.55,
       "Dist_SMA200_%": -41.35,
       "RSI": 42.3,
-      "Vol_rel": 0.89,
+      "Vol_rel": 0.9,
       "VCP_valido": false,
       "RS_Score": 8.7,
-      "Radar_Score": 15.3
+      "Radar_Score": 15.4
     },
     {
       "Ticker": "MP",
@@ -4655,10 +4655,10 @@
       "SMA200": 50.94,
       "Dist_SMA200_%": -31.07,
       "RSI": 45.2,
-      "Vol_rel": 1.28,
+      "Vol_rel": 1.36,
       "VCP_valido": false,
       "RS_Score": 8.3,
-      "Radar_Score": 15.3
+      "Radar_Score": 16.1
     },
     {
       "Ticker": "AMAT",
@@ -4674,7 +4674,7 @@
       "SMA200": 442.55,
       "Dist_SMA200_%": -25.82,
       "RSI": 49.1,
-      "Vol_rel": 1.82,
+      "Vol_rel": 1.85,
       "VCP_valido": true,
       "RS_Score": 7.9,
       "Radar_Score": 51.1
@@ -4712,7 +4712,7 @@
       "SMA200": 50.03,
       "Dist_SMA200_%": -29.21,
       "RSI": 22.2,
-      "Vol_rel": 1.5,
+      "Vol_rel": 1.51,
       "VCP_valido": false,
       "RS_Score": 7.2,
       "Radar_Score": 20.9
@@ -4750,7 +4750,7 @@
       "SMA200": 278.7,
       "Dist_SMA200_%": -29.25,
       "RSI": 49.7,
-      "Vol_rel": 1.81,
+      "Vol_rel": 1.84,
       "VCP_valido": false,
       "RS_Score": 6.4,
       "Radar_Score": 20.7
@@ -4769,10 +4769,10 @@
       "SMA200": 18.3,
       "Dist_SMA200_%": -45.57,
       "RSI": 53.1,
-      "Vol_rel": 1.31,
+      "Vol_rel": 1.33,
       "VCP_valido": true,
       "RS_Score": 6.0,
-      "Radar_Score": 44.9
+      "Radar_Score": 45.1
     },
     {
       "Ticker": "BMNR",
@@ -4788,10 +4788,10 @@
       "SMA200": 19.55,
       "Dist_SMA200_%": -35.18,
       "RSI": 45.1,
-      "Vol_rel": 0.91,
+      "Vol_rel": 0.92,
       "VCP_valido": false,
       "RS_Score": 5.7,
-      "Radar_Score": 14.6
+      "Radar_Score": 14.7
     },
     {
       "Ticker": "SATL",
@@ -4807,7 +4807,7 @@
       "SMA200": 5.16,
       "Dist_SMA200_%": -44.97,
       "RSI": 51.9,
-      "Vol_rel": 2.34,
+      "Vol_rel": 2.62,
       "VCP_valido": false,
       "RS_Score": 5.3,
       "Radar_Score": 20.3
@@ -4826,10 +4826,10 @@
       "SMA200": 88.57,
       "Dist_SMA200_%": -33.61,
       "RSI": 49.4,
-      "Vol_rel": 1.37,
+      "Vol_rel": 1.38,
       "VCP_valido": true,
       "RS_Score": 4.9,
-      "Radar_Score": 48.9
+      "Radar_Score": 49.0
     },
     {
       "Ticker": "OKLO",
@@ -4864,10 +4864,10 @@
       "SMA200": 65.68,
       "Dist_SMA200_%": -57.19,
       "RSI": 48.4,
-      "Vol_rel": 1.17,
+      "Vol_rel": 1.18,
       "VCP_valido": true,
       "RS_Score": 4.2,
-      "Radar_Score": 46.7
+      "Radar_Score": 46.8
     },
     {
       "Ticker": "COIN",
@@ -4883,10 +4883,10 @@
       "SMA200": 165.58,
       "Dist_SMA200_%": -43.43,
       "RSI": 42.5,
-      "Vol_rel": 1.02,
+      "Vol_rel": 1.05,
       "VCP_valido": false,
       "RS_Score": 3.8,
-      "Radar_Score": 15.1
+      "Radar_Score": 15.4
     },
     {
       "Ticker": "GT",
@@ -4902,10 +4902,10 @@
       "SMA200": 5.71,
       "Dist_SMA200_%": -47.63,
       "RSI": 36.8,
-      "Vol_rel": 1.41,
+      "Vol_rel": 1.42,
       "VCP_valido": false,
       "RS_Score": 3.4,
-      "Radar_Score": 18.9
+      "Radar_Score": 19.0
     },
     {
       "Ticker": "SPCE",
@@ -4921,7 +4921,7 @@
       "SMA200": 2.73,
       "Dist_SMA200_%": -57.47,
       "RSI": 50.7,
-      "Vol_rel": 2.06,
+      "Vol_rel": 2.4,
       "VCP_valido": true,
       "RS_Score": 3.0,
       "Radar_Score": 45.9
@@ -4940,10 +4940,10 @@
       "SMA200": 161.95,
       "Dist_SMA200_%": -42.99,
       "RSI": 51.8,
-      "Vol_rel": 1.14,
+      "Vol_rel": 1.16,
       "VCP_valido": false,
       "RS_Score": 2.6,
-      "Radar_Score": 15.9
+      "Radar_Score": 16.1
     },
     {
       "Ticker": "BIOX",
@@ -4978,10 +4978,10 @@
       "SMA200": 39.02,
       "Dist_SMA200_%": -63.66,
       "RSI": 46.7,
-      "Vol_rel": 0.98,
+      "Vol_rel": 0.99,
       "VCP_valido": false,
       "RS_Score": 1.9,
-      "Radar_Score": 14.1
+      "Radar_Score": 14.2
     },
     {
       "Ticker": "MSTR",
@@ -4997,10 +4997,10 @@
       "SMA200": 125.82,
       "Dist_SMA200_%": -52.99,
       "RSI": 31.7,
-      "Vol_rel": 1.0,
+      "Vol_rel": 1.02,
       "VCP_valido": false,
       "RS_Score": 1.5,
-      "Radar_Score": 14.2
+      "Radar_Score": 14.4
     },
     {
       "Ticker": "LAC",
@@ -5016,7 +5016,7 @@
       "SMA200": 3.32,
       "Dist_SMA200_%": -68.12,
       "RSI": 14.3,
-      "Vol_rel": 1.84,
+      "Vol_rel": 1.85,
       "VCP_valido": false,
       "RS_Score": 1.1,
       "Radar_Score": 15.3
@@ -5035,10 +5035,10 @@
       "SMA200": 9.7,
       "Dist_SMA200_%": -50.39,
       "RSI": 10.9,
-      "Vol_rel": 0.91,
+      "Vol_rel": 0.92,
       "VCP_valido": false,
       "RS_Score": 0.8,
-      "Radar_Score": 13.1
+      "Radar_Score": 13.2
     },
     {
       "Ticker": "BAK",
@@ -5224,13 +5224,13 @@
           {
             "ola": 4,
             "rango_%": 9.04,
-            "vol_prom": 16577740.0
+            "vol_prom": 16642196.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
       },
       "RSI": 39.5,
-      "Vol_rel": 1.92,
+      "Vol_rel": 1.96,
       "SMA21": 78.94,
       "Precio": 78.4,
       "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
@@ -5254,6 +5254,7 @@
       "Score_num": 3.0,
       "Señales": [
         "cruce SMA50",
+        "volumen fuerte",
         "RSI diario sano",
         "RSI semanal cruzó alcista"
       ],
@@ -5279,13 +5280,13 @@
           {
             "ola": 4,
             "rango_%": 13.07,
-            "vol_prom": 40106010.0
+            "vol_prom": 40416950.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 42.6,
-      "Vol_rel": 1.44,
+      "Vol_rel": 1.52,
       "SMA21": 381.39,
       "Precio": 393.33,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -5295,7 +5296,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 50.5,
+      "Radar_Score": 51.1,
       "Dist_Max52w_%": -19.5,
       "RS_sector": 50.4,
       "Var_SPY_dia_%": 1.15
@@ -5334,13 +5335,13 @@
           {
             "ola": 4,
             "rango_%": 40.35,
-            "vol_prom": 58115599.0
+            "vol_prom": 58202801.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
       },
       "RSI": 59.0,
-      "Vol_rel": 1.56,
+      "Vol_rel": 1.58,
       "SMA21": 46.31,
       "Precio": 55.51,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -5388,13 +5389,13 @@
           {
             "ola": 4,
             "rango_%": 24.12,
-            "vol_prom": 4386224.0
+            "vol_prom": 4415616.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
       },
       "RSI": 63.5,
-      "Vol_rel": 1.03,
+      "Vol_rel": 1.08,
       "SMA21": 59.3,
       "Precio": 67.71,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -5404,7 +5405,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 51.7,
+      "Radar_Score": 52.2,
       "Dist_Max52w_%": -20.4,
       "RS_sector": 67.8,
       "Var_SPY_dia_%": 1.15
@@ -5441,13 +5442,13 @@
           {
             "ola": 4,
             "rango_%": 25.87,
-            "vol_prom": 25958274.0
+            "vol_prom": 26005996.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 63.1,
-      "Vol_rel": 1.06,
+      "Vol_rel": 1.07,
       "SMA21": 443.51,
       "Precio": 512.84,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -5457,7 +5458,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 39.1,
+      "Radar_Score": 39.2,
       "Dist_Max52w_%": -21.0,
       "RS_sector": 51.0,
       "Var_SPY_dia_%": 1.15
@@ -5496,13 +5497,13 @@
           {
             "ola": 4,
             "rango_%": 15.67,
-            "vol_prom": 11046531.0
+            "vol_prom": 11086909.0
           }
         ],
         "motivo": null
       },
       "RSI": 49.3,
-      "Vol_rel": 1.86,
+      "Vol_rel": 1.88,
       "SMA21": 161.46,
       "Precio": 168.85,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -5547,13 +5548,13 @@
           {
             "ola": 4,
             "rango_%": 20.18,
-            "vol_prom": 896783.0
+            "vol_prom": 897698.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 21.7,
-      "Vol_rel": 0.68,
+      "Vol_rel": 0.69,
       "SMA21": 44.96,
       "Precio": 39.99,
       "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
@@ -5563,7 +5564,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 37.8,
+      "Radar_Score": 37.9,
       "Dist_Max52w_%": -43.2,
       "RS_sector": 51.0,
       "Var_SPY_dia_%": 1.15
@@ -5603,13 +5604,13 @@
           {
             "ola": 4,
             "rango_%": 5.8,
-            "vol_prom": 41372439.0
+            "vol_prom": 42415319.0
           }
         ],
         "motivo": null
       },
       "RSI": 56.0,
-      "Vol_rel": 1.76,
+      "Vol_rel": 1.97,
       "SMA21": 255.25,
       "Precio": 264.38,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -5657,13 +5658,13 @@
           {
             "ola": 4,
             "rango_%": 12.67,
-            "vol_prom": 4091209.0
+            "vol_prom": 4172779.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
       },
       "RSI": 44.3,
-      "Vol_rel": 1.8,
+      "Vol_rel": 1.97,
       "SMA21": 169.54,
       "Precio": 166.83,
       "fecha_evento": "2026-12-18T00:29:31.323480+00:00",
@@ -5713,13 +5714,13 @@
           {
             "ola": 4,
             "rango_%": 8.91,
-            "vol_prom": 1940487.0
+            "vol_prom": 1960712.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
       },
       "RSI": 49.6,
-      "Vol_rel": 2.07,
+      "Vol_rel": 2.18,
       "SMA21": 458.44,
       "Precio": 461.33,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -5768,13 +5769,13 @@
           {
             "ola": 4,
             "rango_%": 5.2,
-            "vol_prom": 14193066.0
+            "vol_prom": 14280814.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 52.1,
-      "Vol_rel": 7.28,
+      "Vol_rel": 7.34,
       "SMA21": 82.94,
       "Precio": 85.1,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -5821,13 +5822,13 @@
           {
             "ola": 4,
             "rango_%": 6.51,
-            "vol_prom": 54767362.0
+            "vol_prom": 55017779.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 43.7,
-      "Vol_rel": 1.19,
+      "Vol_rel": 1.23,
       "SMA21": 11.73,
       "Precio": 11.86,
       "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
@@ -5837,7 +5838,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 29.6,
+      "Radar_Score": 30.0,
       "Dist_Max52w_%": -30.4,
       "RS_sector": 50.4,
       "Var_SPY_dia_%": 1.15
@@ -5876,13 +5877,13 @@
           {
             "ola": 4,
             "rango_%": 5.92,
-            "vol_prom": 55147603.0
+            "vol_prom": 55796094.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 57.9,
-      "Vol_rel": 1.79,
+      "Vol_rel": 1.91,
       "SMA21": 22.72,
       "Precio": 23.62,
       "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
@@ -5929,7 +5930,7 @@
           {
             "ola": 4,
             "rango_%": 11.96,
-            "vol_prom": 58331290.0
+            "vol_prom": 58352204.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
@@ -5983,13 +5984,13 @@
           {
             "ola": 4,
             "rango_%": 11.43,
-            "vol_prom": 3406616.0
+            "vol_prom": 3410426.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 62.3,
-      "Vol_rel": 0.89,
+      "Vol_rel": 0.9,
       "SMA21": 70.77,
       "Precio": 76.7,
       "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
@@ -5999,7 +6000,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 33.6,
+      "Radar_Score": 33.7,
       "Dist_Max52w_%": -17.3,
       "RS_sector": 48.1,
       "Var_SPY_dia_%": 1.15
@@ -6038,13 +6039,13 @@
           {
             "ola": 4,
             "rango_%": 4.17,
-            "vol_prom": 6526394.0
+            "vol_prom": 6570775.0
           }
         ],
         "motivo": null
       },
       "RSI": 51.6,
-      "Vol_rel": 4.35,
+      "Vol_rel": 4.42,
       "SMA21": 571.33,
       "Precio": 576.17,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -6093,13 +6094,13 @@
           {
             "ola": 4,
             "rango_%": 4.03,
-            "vol_prom": 11787483.0
+            "vol_prom": 11845779.0
           }
         ],
         "motivo": null
       },
       "RSI": 46.4,
-      "Vol_rel": 2.77,
+      "Vol_rel": 2.82,
       "SMA21": 138.38,
       "Precio": 139.37,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -6147,13 +6148,13 @@
           {
             "ola": 4,
             "rango_%": 16.13,
-            "vol_prom": 19343916.0
+            "vol_prom": 19437183.0
           }
         ],
         "motivo": null
       },
       "RSI": 74.4,
-      "Vol_rel": 1.94,
+      "Vol_rel": 1.98,
       "SMA21": 175.85,
       "Precio": 204.26,
       "fecha_evento": "2026-12-17T01:46:27.433372+00:00",
@@ -6173,10 +6174,11 @@
       "Sector": "Tecnología",
       "Tipo": "tecnico",
       "Estado": "🔨 Recién cruzó, sin confirmar",
-      "Score": "2/7",
-      "Score_num": 2.0,
+      "Score": "3/7",
+      "Score_num": 3.0,
       "Señales": [
         "cruce SMA50",
+        "volumen fuerte",
         "base ordenada"
       ],
       "VCP": {
@@ -6201,13 +6203,13 @@
           {
             "ola": 4,
             "rango_%": 11.37,
-            "vol_prom": 1405799.0
+            "vol_prom": 1414686.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 40.0,
-      "Vol_rel": 1.49,
+      "Vol_rel": 1.55,
       "SMA21": 616.96,
       "Precio": 598.79,
       "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
@@ -6217,7 +6219,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 61.0,
+      "Radar_Score": 61.1,
       "Dist_Max52w_%": -7.6,
       "RS_sector": 51.0,
       "Var_SPY_dia_%": 1.15
@@ -6361,13 +6363,13 @@
           {
             "ola": 4,
             "rango_%": 28.54,
-            "vol_prom": 6021227.0
+            "vol_prom": 6028550.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 60.3,
-      "Vol_rel": 1.11,
+      "Vol_rel": 1.12,
       "SMA21": 167.18,
       "Precio": 195.25,
       "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
@@ -6377,7 +6379,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 21.4,
+      "Radar_Score": 21.5,
       "Dist_Max52w_%": -55.6,
       "RS_sector": 51.0,
       "Var_SPY_dia_%": 1.15
@@ -6414,13 +6416,13 @@
           {
             "ola": 4,
             "rango_%": 26.06,
-            "vol_prom": 44891161.0
+            "vol_prom": 44988368.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 73.4,
-      "Vol_rel": 2.59,
+      "Vol_rel": 2.61,
       "SMA21": 333.22,
       "Precio": 391.05,
       "fecha_evento": "2026-12-17T01:46:27.433372+00:00",
@@ -6468,13 +6470,13 @@
           {
             "ola": 4,
             "rango_%": 15.77,
-            "vol_prom": 8636218.0
+            "vol_prom": 8966915.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
       },
       "RSI": 55.5,
-      "Vol_rel": 2.8,
+      "Vol_rel": 3.1,
       "SMA21": 278.95,
       "Precio": 299.9,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -6578,13 +6580,13 @@
           {
             "ola": 4,
             "rango_%": 15.15,
-            "vol_prom": 11765172.0
+            "vol_prom": 11802855.0
           }
         ],
         "motivo": null
       },
       "RSI": 54.2,
-      "Vol_rel": 1.76,
+      "Vol_rel": 1.79,
       "SMA21": 142.06,
       "Precio": 152.82,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -6634,13 +6636,13 @@
           {
             "ola": 4,
             "rango_%": 28.07,
-            "vol_prom": 6730930.0
+            "vol_prom": 6779473.0
           }
         ],
         "motivo": null
       },
       "RSI": 60.7,
-      "Vol_rel": 1.77,
+      "Vol_rel": 1.84,
       "SMA21": 312.1,
       "Precio": 365.1,
       "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
@@ -6690,13 +6692,13 @@
           {
             "ola": 4,
             "rango_%": 19.38,
-            "vol_prom": 3761140.0
+            "vol_prom": 3776020.0
           }
         ],
         "motivo": null
       },
       "RSI": 55.5,
-      "Vol_rel": 1.03,
+      "Vol_rel": 1.06,
       "SMA21": 752.23,
       "Precio": 817.66,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -6706,7 +6708,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 55.7,
+      "Radar_Score": 56.0,
       "Dist_Max52w_%": -30.4,
       "RS_sector": 46.7,
       "Var_SPY_dia_%": 1.15
@@ -6724,7 +6726,7 @@
       ],
       "VCP": null,
       "RSI": 62.8,
-      "Vol_rel": 2.35,
+      "Vol_rel": 2.45,
       "SMA21": null,
       "Precio": 409.15,
       "fecha_evento": "2026-12-17T18:09:59.378085+00:00",
@@ -6772,13 +6774,13 @@
           {
             "ola": 4,
             "rango_%": 8.29,
-            "vol_prom": 5347807.0
+            "vol_prom": 5355207.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 55.3,
-      "Vol_rel": 1.41,
+      "Vol_rel": 1.42,
       "SMA21": 76.79,
       "Precio": 81.37,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -6788,7 +6790,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 39.6,
+      "Radar_Score": 39.7,
       "Dist_Max52w_%": -16.9,
       "RS_sector": 50.1,
       "Var_SPY_dia_%": 1.15
@@ -6826,13 +6828,13 @@
           {
             "ola": 4,
             "rango_%": 4.51,
-            "vol_prom": 4655677.0
+            "vol_prom": 4772152.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
       },
       "RSI": 62.0,
-      "Vol_rel": 2.12,
+      "Vol_rel": 2.37,
       "SMA21": 125.85,
       "Precio": 128.86,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -6880,13 +6882,13 @@
           {
             "ola": 4,
             "rango_%": 8.39,
-            "vol_prom": 2474057.0
+            "vol_prom": 2477625.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 37.4,
-      "Vol_rel": 1.93,
+      "Vol_rel": 1.94,
       "SMA21": 1068.06,
       "Precio": 1041.02,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -6935,13 +6937,13 @@
           {
             "ola": 4,
             "rango_%": 13.15,
-            "vol_prom": 11510783.0
+            "vol_prom": 11566168.0
           }
         ],
         "motivo": null
       },
       "RSI": 57.3,
-      "Vol_rel": 1.74,
+      "Vol_rel": 1.77,
       "SMA21": 236.72,
       "Precio": 255.14,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -6990,7 +6992,7 @@
           {
             "ola": 4,
             "rango_%": 6.17,
-            "vol_prom": 3607256.0
+            "vol_prom": 3610076.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
@@ -7041,13 +7043,13 @@
           {
             "ola": 4,
             "rango_%": 9.8,
-            "vol_prom": 16025823.0
+            "vol_prom": 16053133.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
       },
       "RSI": 69.4,
-      "Vol_rel": 1.22,
+      "Vol_rel": 1.24,
       "SMA21": 641.27,
       "Precio": 712.46,
       "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
@@ -7057,7 +7059,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 57.9,
+      "Radar_Score": 58.1,
       "Dist_Max52w_%": -8.3,
       "RS_sector": 51.0,
       "Var_SPY_dia_%": 1.15
@@ -7067,9 +7069,10 @@
       "Sector": "Materiales",
       "Tipo": "tecnico",
       "Estado": "✅ Confirmado",
-      "Score": "1/7",
-      "Score_num": 1.0,
+      "Score": "2/7",
+      "Score_num": 2.0,
       "Señales": [
+        "volumen fuerte",
         "RSI diario sano"
       ],
       "VCP": {
@@ -7094,13 +7097,13 @@
           {
             "ola": 4,
             "rango_%": 8.12,
-            "vol_prom": 3210870.0
+            "vol_prom": 3220836.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 42.9,
-      "Vol_rel": 1.49,
+      "Vol_rel": 1.52,
       "SMA21": 186.51,
       "Precio": 185.43,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -7110,7 +7113,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 55.9,
+      "Radar_Score": 56.0,
       "Dist_Max52w_%": -4.0,
       "RS_sector": 40.5,
       "Var_SPY_dia_%": 1.15
@@ -7149,13 +7152,13 @@
           {
             "ola": 4,
             "rango_%": 18.19,
-            "vol_prom": 10948064.0
+            "vol_prom": 10987981.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
       },
       "RSI": 48.5,
-      "Vol_rel": 2.01,
+      "Vol_rel": 2.04,
       "SMA21": 233.63,
       "Precio": 240.76,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -7203,13 +7206,13 @@
           {
             "ola": 4,
             "rango_%": 29.27,
-            "vol_prom": 44539998.0
+            "vol_prom": 44705558.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
       },
       "RSI": 60.9,
-      "Vol_rel": 1.59,
+      "Vol_rel": 1.63,
       "SMA21": 714.29,
       "Precio": 806.37,
       "fecha_evento": "2026-12-17T01:46:27.433372+00:00",
@@ -7228,7 +7231,7 @@
       "Ticker": "ORCL",
       "Sector": "Tecnología",
       "Tipo": "tecnico",
-      "Estado": "🔨 Recién cruzó, sin confirmar",
+      "Estado": "✅ Confirmado",
       "Score": "1/7",
       "Score_num": 1.0,
       "Señales": [
@@ -7256,23 +7259,23 @@
           {
             "ola": 4,
             "rango_%": 27.07,
-            "vol_prom": 47979539.0
+            "vol_prom": 48221009.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 60.6,
-      "Vol_rel": 1.04,
+      "Vol_rel": 1.1,
       "SMA21": 105.86,
       "Precio": 120.46,
-      "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
+      "fecha_evento": "2026-12-19T00:25:12.089449+00:00",
       "Stop_sugerido": null,
       "Var_dia_%": null,
       "Señal técnica": "MANTENER",
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 27.4,
+      "Radar_Score": 28.0,
       "Dist_Max52w_%": -51.1,
       "RS_sector": 51.0,
       "Var_SPY_dia_%": 1.15
@@ -7290,7 +7293,7 @@
       ],
       "VCP": null,
       "RSI": 70.6,
-      "Vol_rel": 1.63,
+      "Vol_rel": 1.69,
       "SMA21": null,
       "Precio": 487.45,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -7338,13 +7341,13 @@
           {
             "ola": 4,
             "rango_%": 8.58,
-            "vol_prom": 8749526.0
+            "vol_prom": 8803665.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 37.7,
-      "Vol_rel": 1.93,
+      "Vol_rel": 1.99,
       "SMA21": 106.32,
       "Precio": 104.88,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -7392,13 +7395,13 @@
           {
             "ola": 4,
             "rango_%": 6.49,
-            "vol_prom": 27706294.0
+            "vol_prom": 27749260.0
           }
         ],
         "motivo": null
       },
       "RSI": 55.3,
-      "Vol_rel": 0.78,
+      "Vol_rel": 0.8,
       "SMA21": 5.31,
       "Precio": 5.56,
       "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
@@ -7408,7 +7411,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 71.3,
+      "Radar_Score": 71.5,
       "Dist_Max52w_%": -36.7,
       "RS_sector": 51.0,
       "Var_SPY_dia_%": 1.15
@@ -7447,13 +7450,13 @@
           {
             "ola": 4,
             "rango_%": 5.26,
-            "vol_prom": 8149811.0
+            "vol_prom": 8252811.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 52.5,
-      "Vol_rel": 1.75,
+      "Vol_rel": 1.87,
       "SMA21": 138.73,
       "Precio": 140.01,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -7502,13 +7505,13 @@
           {
             "ola": 4,
             "rango_%": 12.0,
-            "vol_prom": 4461227.0
+            "vol_prom": 4467402.0
           }
         ],
         "motivo": null
       },
       "RSI": 50.0,
-      "Vol_rel": 1.34,
+      "Vol_rel": 1.35,
       "SMA21": 106.23,
       "Precio": 106.82,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -7518,7 +7521,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 63.1,
+      "Radar_Score": 63.2,
       "Dist_Max52w_%": -21.5,
       "RS_sector": 46.0,
       "Var_SPY_dia_%": 1.15
@@ -7557,13 +7560,13 @@
           {
             "ola": 4,
             "rango_%": 5.63,
-            "vol_prom": 1244252.0
+            "vol_prom": 1291833.0
           }
         ],
         "motivo": null
       },
       "RSI": 53.4,
-      "Vol_rel": 1.95,
+      "Vol_rel": 2.23,
       "SMA21": 532.71,
       "Precio": 524.96,
       "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
@@ -7611,13 +7614,13 @@
           {
             "ola": 4,
             "rango_%": 34.05,
-            "vol_prom": 4242804.0
+            "vol_prom": 4246917.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 56.6,
-      "Vol_rel": 1.04,
+      "Vol_rel": 1.05,
       "SMA21": 202.82,
       "Precio": 240.62,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -7627,7 +7630,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 22.8,
+      "Radar_Score": 22.9,
       "Dist_Max52w_%": -50.2,
       "RS_sector": 51.0,
       "Var_SPY_dia_%": 1.15
@@ -7667,13 +7670,13 @@
           {
             "ola": 4,
             "rango_%": 6.42,
-            "vol_prom": 7756224.0
+            "vol_prom": 7774506.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 54.6,
-      "Vol_rel": 2.19,
+      "Vol_rel": 2.21,
       "SMA21": 149.33,
       "Precio": 153.22,
       "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
@@ -7702,7 +7705,7 @@
       ],
       "VCP": null,
       "RSI": 32.3,
-      "Vol_rel": 1.76,
+      "Vol_rel": 1.8,
       "SMA21": null,
       "Precio": 268.2,
       "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
@@ -7730,7 +7733,7 @@
       ],
       "VCP": null,
       "RSI": 63.6,
-      "Vol_rel": 3.91,
+      "Vol_rel": 3.93,
       "SMA21": null,
       "Precio": 31.25,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -7778,13 +7781,13 @@
           {
             "ola": 4,
             "rango_%": 21.13,
-            "vol_prom": 4967248.0
+            "vol_prom": 4976987.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
       },
       "RSI": 65.0,
-      "Vol_rel": 2.15,
+      "Vol_rel": 2.17,
       "SMA21": 246.74,
       "Precio": 273.67,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -7863,13 +7866,13 @@
           {
             "ola": 4,
             "rango_%": 13.33,
-            "vol_prom": 3347329.0
+            "vol_prom": 3360143.0
           }
         ],
         "motivo": null
       },
       "RSI": 54.4,
-      "Vol_rel": 1.91,
+      "Vol_rel": 1.94,
       "SMA21": 80.73,
       "Precio": 80.64,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -7919,13 +7922,13 @@
           {
             "ola": 4,
             "rango_%": 5.04,
-            "vol_prom": 1308208.0
+            "vol_prom": 1320837.0
           }
         ],
         "motivo": null
       },
       "RSI": 41.6,
-      "Vol_rel": 1.71,
+      "Vol_rel": 1.79,
       "SMA21": 304.3,
       "Precio": 302.02,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -7974,13 +7977,13 @@
           {
             "ola": 4,
             "rango_%": 5.6,
-            "vol_prom": 675788.0
+            "vol_prom": 676209.0
           }
         ],
         "motivo": null
       },
       "RSI": 46.5,
-      "Vol_rel": 1.53,
+      "Vol_rel": 1.54,
       "SMA21": 33.71,
       "Precio": 33.47,
       "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
@@ -8029,13 +8032,13 @@
           {
             "ola": 4,
             "rango_%": 9.21,
-            "vol_prom": 2844063.0
+            "vol_prom": 2852160.0
           }
         ],
         "motivo": null
       },
       "RSI": 49.4,
-      "Vol_rel": 2.41,
+      "Vol_rel": 2.43,
       "SMA21": 226.57,
       "Precio": 227.5,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -8084,13 +8087,13 @@
           {
             "ola": 4,
             "rango_%": 13.79,
-            "vol_prom": 12981117.0
+            "vol_prom": 13034987.0
           }
         ],
         "motivo": null
       },
       "RSI": 47.0,
-      "Vol_rel": 1.22,
+      "Vol_rel": 1.25,
       "SMA21": 29.59,
       "Precio": 29.85,
       "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
@@ -8100,7 +8103,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 84.2,
+      "Radar_Score": 84.5,
       "Dist_Max52w_%": -15.0,
       "RS_sector": 51.0,
       "Var_SPY_dia_%": 1.15
@@ -8139,13 +8142,13 @@
           {
             "ola": 4,
             "rango_%": 18.55,
-            "vol_prom": 4632633.0
+            "vol_prom": 4641842.0
           }
         ],
         "motivo": null
       },
       "RSI": 58.0,
-      "Vol_rel": 1.02,
+      "Vol_rel": 1.03,
       "SMA21": 56.99,
       "Precio": 63.91,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -8155,7 +8158,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 51.3,
+      "Radar_Score": 51.4,
       "Dist_Max52w_%": -52.0,
       "RS_sector": 51.0,
       "Var_SPY_dia_%": 1.15
@@ -8193,7 +8196,7 @@
           {
             "ola": 4,
             "rango_%": 5.17,
-            "vol_prom": 7160517.0
+            "vol_prom": 7161082.0
           }
         ],
         "motivo": null
@@ -8249,13 +8252,13 @@
           {
             "ola": 4,
             "rango_%": 7.73,
-            "vol_prom": 1100149.0
+            "vol_prom": 1102263.0
           }
         ],
         "motivo": null
       },
       "RSI": 47.5,
-      "Vol_rel": 1.87,
+      "Vol_rel": 1.89,
       "SMA21": 599.56,
       "Precio": 601.16,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -8303,13 +8306,13 @@
           {
             "ola": 4,
             "rango_%": 7.59,
-            "vol_prom": 9203915.0
+            "vol_prom": 9244729.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 49.9,
-      "Vol_rel": 2.12,
+      "Vol_rel": 2.17,
       "SMA21": 76.33,
       "Precio": 76.39,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -8358,7 +8361,7 @@
           {
             "ola": 4,
             "rango_%": 12.08,
-            "vol_prom": 54635679.0
+            "vol_prom": 54648076.0
           }
         ],
         "motivo": null
@@ -8414,13 +8417,13 @@
           {
             "ola": 4,
             "rango_%": 10.69,
-            "vol_prom": 1645155.0
+            "vol_prom": 1673244.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 53.9,
-      "Vol_rel": 2.1,
+      "Vol_rel": 2.25,
       "SMA21": 255.36,
       "Precio": 266.66,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -8468,13 +8471,13 @@
           {
             "ola": 4,
             "rango_%": 7.85,
-            "vol_prom": 11652231.0
+            "vol_prom": 11661121.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
       },
       "RSI": 33.3,
-      "Vol_rel": 1.88,
+      "Vol_rel": 1.89,
       "SMA21": 40.3,
       "Precio": 38.49,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -8523,13 +8526,13 @@
           {
             "ola": 4,
             "rango_%": 3.19,
-            "vol_prom": 6151630.0
+            "vol_prom": 6283757.0
           }
         ],
         "motivo": null
       },
       "RSI": 39.2,
-      "Vol_rel": 1.58,
+      "Vol_rel": 1.77,
       "SMA21": 58.99,
       "Precio": 58.14,
       "fecha_evento": "2026-12-18T21:33:37.077526+00:00",
@@ -8577,13 +8580,13 @@
           {
             "ola": 4,
             "rango_%": 8.14,
-            "vol_prom": 4143679.0
+            "vol_prom": 4154676.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
       },
       "RSI": 40.9,
-      "Vol_rel": 2.01,
+      "Vol_rel": 2.04,
       "SMA21": 107.41,
       "Precio": 103.61,
       "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
@@ -8630,7 +8633,7 @@
           {
             "ola": 4,
             "rango_%": 6.83,
-            "vol_prom": 405887.0
+            "vol_prom": 405888.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
@@ -8656,9 +8659,11 @@
       "Sector": "Tecnología",
       "Tipo": "tecnico",
       "Estado": "✅ Confirmado",
-      "Score": "0/7",
-      "Score_num": 0.0,
-      "Señales": [],
+      "Score": "1/7",
+      "Score_num": 1.0,
+      "Señales": [
+        "volumen fuerte"
+      ],
       "VCP": {
         "valido": false,
         "contracciones_detectadas": 1,
@@ -8681,13 +8686,13 @@
           {
             "ola": 4,
             "rango_%": 32.36,
-            "vol_prom": 22133056.0
+            "vol_prom": 22178023.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 71.1,
-      "Vol_rel": 1.49,
+      "Vol_rel": 1.51,
       "SMA21": 9.94,
       "Precio": 13.21,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -8697,7 +8702,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 46.4,
+      "Radar_Score": 46.5,
       "Dist_Max52w_%": -51.1,
       "RS_sector": 51.0,
       "Var_SPY_dia_%": 1.15
@@ -8736,13 +8741,13 @@
           {
             "ola": 4,
             "rango_%": 16.76,
-            "vol_prom": 14679717.0
+            "vol_prom": 14703207.0
           }
         ],
         "motivo": null
       },
       "RSI": 48.2,
-      "Vol_rel": 0.77,
+      "Vol_rel": 0.78,
       "SMA21": 17.77,
       "Precio": 18.39,
       "fecha_evento": "2026-12-17T01:46:27.433372+00:00",
@@ -8752,7 +8757,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 49.5,
+      "Radar_Score": 49.6,
       "Dist_Max52w_%": -35.9,
       "RS_sector": 51.0,
       "Var_SPY_dia_%": 1.15
@@ -8789,13 +8794,13 @@
           {
             "ola": 4,
             "rango_%": 11.41,
-            "vol_prom": 18494196.0
+            "vol_prom": 18544204.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
       },
       "RSI": 60.2,
-      "Vol_rel": 1.45,
+      "Vol_rel": 1.48,
       "SMA21": 54.46,
       "Precio": 59.93,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -8805,7 +8810,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 28.5,
+      "Radar_Score": 28.8,
       "Dist_Max52w_%": -60.1,
       "RS_sector": 47.6,
       "Var_SPY_dia_%": 1.15
@@ -8844,7 +8849,7 @@
           {
             "ola": 4,
             "rango_%": 7.14,
-            "vol_prom": 268292.0
+            "vol_prom": 268332.0
           }
         ],
         "motivo": "solo 0 contracción(es), se necesitan 2"
@@ -8870,9 +8875,10 @@
       "Sector": "Salud",
       "Tipo": "tecnico",
       "Estado": "✅ Confirmado",
-      "Score": "1/7",
-      "Score_num": 1.0,
+      "Score": "2/7",
+      "Score_num": 2.0,
       "Señales": [
+        "volumen fuerte",
         "RSI diario sano"
       ],
       "VCP": {
@@ -8897,13 +8903,13 @@
           {
             "ola": 4,
             "rango_%": 7.69,
-            "vol_prom": 2013886.0
+            "vol_prom": 2019552.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 57.5,
-      "Vol_rel": 1.5,
+      "Vol_rel": 1.53,
       "SMA21": 690.15,
       "Precio": 712.39,
       "fecha_evento": "2026-12-17T22:20:54.074304+00:00",
@@ -8954,13 +8960,13 @@
           {
             "ola": 4,
             "rango_%": 9.61,
-            "vol_prom": 6283119.0
+            "vol_prom": 6331405.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 44.3,
-      "Vol_rel": 2.55,
+      "Vol_rel": 2.62,
       "SMA21": 164.27,
       "Precio": 164.96,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -9063,13 +9069,13 @@
           {
             "ola": 4,
             "rango_%": 11.49,
-            "vol_prom": 5136572.0
+            "vol_prom": 5185462.0
           }
         ],
         "motivo": "solo 1 contracción(es), se necesitan 2"
       },
       "RSI": 64.0,
-      "Vol_rel": 1.39,
+      "Vol_rel": 1.49,
       "SMA21": 128.56,
       "Precio": 139.86,
       "fecha_evento": "2026-12-18T17:56:55.214831+00:00",
@@ -9079,7 +9085,7 @@
       "Recomendación final": "MANTENER",
       "Ajustado por": "sin ajustes",
       "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 38.3,
+      "Radar_Score": 39.3,
       "Dist_Max52w_%": -22.0,
       "RS_sector": 46.7,
       "Var_SPY_dia_%": 1.15
