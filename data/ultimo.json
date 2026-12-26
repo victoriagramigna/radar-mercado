@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-25T23:29:29.310443+00:00",
+  "generado_utc": "2026-12-26T01:06:10.071254+00:00",
   "proxima_corrida_estimada_utc": "2026-12-28T14:00:00+00:00",
   "tickers_ok": 265,
   "tickers_fallidos": [
@@ -5346,58 +5346,6 @@
       "Radar_Score": 65.1,
       "Dist_Max52w_%": -68.2,
       "RS_sector": 54.9,
-      "Var_SPY_dia_%": 0.79
-    },
-    {
-      "Ticker": "CRWV",
-      "Sector": "Tecnología",
-      "Tipo": "tecnico",
-      "Estado": "✅ Confirmado",
-      "Score": "2/7",
-      "Score_num": 2,
-      "Señales": [
-        "RSI diario sano",
-        "RSI semanal cruzó alcista"
-      ],
-      "VCP": {
-        "valido": false,
-        "contracciones_detectadas": 1,
-        "olas": [
-          {
-            "ola": 1,
-            "rango_%": 39.19,
-            "vol_prom": 69631490.0
-          },
-          {
-            "ola": 2,
-            "rango_%": 43.25,
-            "vol_prom": 75693780.0
-          },
-          {
-            "ola": 3,
-            "rango_%": 24.33,
-            "vol_prom": 49223110.0
-          },
-          {
-            "ola": 4,
-            "rango_%": 44.25,
-            "vol_prom": 53475120.0
-          }
-        ],
-        "motivo": "solo 1 contracción(es), se necesitan 2"
-      },
-      "RSI": 62.5,
-      "Vol_rel": 0.53,
-      "SMA21": 48.43,
-      "Precio": 57.05,
-      "fecha_evento": "2026-12-23T23:47:38.798653+00:00",
-      "Señal técnica": "MANTENER",
-      "Recomendación final": "MANTENER",
-      "Ajustado por": "sin ajustes",
-      "disclaimer": "Señal técnica basada en reglas propias, no es recomendación de inversión.",
-      "Radar_Score": 21.5,
-      "Dist_Max52w_%": -58.7,
-      "RS_sector": 49.6,
       "Var_SPY_dia_%": 0.79
     },
     {
