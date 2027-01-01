@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2027-01-01T01:29:35.763129+00:00",
+  "generado_utc": "2027-01-01T01:53:34.011849+00:00",
   "proxima_corrida_estimada_utc": "2027-01-01T14:00:00+00:00",
   "tickers_ok": 265,
   "tickers_fallidos": [
@@ -6241,7 +6241,7 @@
       "Ticker": "DOCU",
       "Sector": "Tecnología",
       "Tipo": "tecnico",
-      "Estado": "🔨 Recién cruzó, sin confirmar",
+      "Estado": "✅ Confirmado",
       "Score": "1/7",
       "Score_num": 1.0,
       "Señales": [
@@ -6278,7 +6278,7 @@
       "Vol_rel": 0.5,
       "SMA21": 81.63,
       "Precio": 82.49,
-      "fecha_evento": "2027-01-01T01:29:35.763129+00:00",
+      "fecha_evento": "2027-01-01T01:53:34.011849+00:00",
       "Stop_sugerido": null,
       "Var_dia_%": null,
       "Señal técnica": "MANTENER",

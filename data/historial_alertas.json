@@ -2282,9 +2282,9 @@
   },
   "DOCU": {
     "ultima_fecha": "2027-01-01",
-    "estado": "recien_cruzo",
-    "fecha_evento": "2027-01-01T01:29:35.763129+00:00",
-    "dias_verdes_consecutivos": 1,
+    "estado": "confirmado",
+    "fecha_evento": "2027-01-01T01:53:34.011849+00:00",
+    "dias_verdes_consecutivos": 2,
     "precio": 82.49,
     "lider_soporte_activo": false,
     "fecha_evento_lider": "2026-11-21T02:10:03.211798+00:00",
